@@ -1,0 +1,18 @@
+{
+  "name": "hubble-sm4-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Editable parametric 3D model of the Hubble Space Telescope after Servicing Mission 4 (2009), with a standalone HTML viewer.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "report": "node tools/report.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "pdfjs-dist": "3.11.174",
+    "playwright-core": "1.65.0",
+    "three": "^0.170.0"
+  }
+}

@@ -1,0 +1,2353 @@
+
+===== PAGE 1 =====
+HUBBLE SPACE TELESCOPE SYSTEMS
+he Hubble Space Telescope (HST) has These generate electrical power and charge
+three interacting systems: onboard batteries and communications
+T antennas to receive commands and send
+• The Support Systems Module (SSM), an outer
+telemetry data from the HST. Figure 5-1 shows
+structure that houses the other systems and
+the HST configuration.
+provides services such as electrical power,
+data communications, and pointing control The Telescope performs much like a ground
+and maneuvering observatory. The SSM is designed to support
+• The Optical Telescope Assembly (OTA), functions required by any ground astronomical
+which collects and concentrates the incoming observatory. It provides power, points the
+light in the focal plane for use by the science Telescope, and communicates with the OTA, SI
+instruments C&DH unit, and instruments to ready an
+• Eight major science instruments, four housed observation. Light from an observed target
+in an aft section focal plane structure (FPS) passes through the Telescope and into one or
+and four placed along the circumference of more of the science instruments, where the light
+the spacecraft. With the exception of the Fine is recorded. This information goes to onboard
+Guidance Sensors (FGS), the Science computers for processing, and then it is either
+Instrument Control and Data Handling (SI temporarily stored or sent to Earth in real time,
+C&DH) unit controls all. via the spacecraft communication system.
+Additional systems that also support HST
+The Telescope completes one orbit every 97
+operations include two Solar Arrays (SA).
+minutes and maintains its orbital position along
+MAGNETIC TORQUER (4)
+LIGHT SHIELD
+HIGH GAIN ANTENNA (2)
+APERTURE
+SUPPORT SYSTEMS MODULE FORWARD SHELL
+DOOR
+OPTICAL TELESCOPE ASSEMBLY
+SECONDARY MIRROR ASSEMBLY
+SECONDARY MIRROR BAFFLE
+CENTRAL BAFFLE
+OPTICAL TELESCOPE ASSEMBLY
+PRIMARY MIRROR AND MAIN RING
+FINE GUIDANCE OPTICAL
+CONTROL SENSOR (3)
+OPTICAL TELESCOPE
+ASSEMBLY FOCAL
+PLANE STRUCTURE
+SOLAR ARRAY (2)
+MAIN BAFFLE
+AXIAL SCIENCE
+OPTICAL TELESCOPE ASSEMBLY
+INSTRUMENT
+METERING TRUSS
+MODULE(4)
+SUPPORT SYSTEMS MODULE
+EQUIPMENT SECTION
+OPTICAL TELESCOPE ASSEMBLY
+EQUIPMENT SECTION
+RADIAL SCIENCE
+INSTRUMENT MODULE (1)
+FIXED HEAD STAR TRACKER (3)
+AND RATE SENSOR UNIT (3)
+SUPPORT SYSTEMS MODULE
+AFT SHROUD
+K70110-501
+Fig. 5-1 Hubble Space Telescope – exploded view
+5-1
+K9322-05M
+
+===== PAGE 2 =====
+three axial planes. The primary axis, V1, runs • Reflective surfaces and heaters for thermal
+through the center of the Telescope. The other protection
+two axes parallel the SA masts (V2) and the • Outer doors, latches, handrails, and footholds
+High Gain Antenna (HGA) masts (V3) (see designed for astronaut use during on-orbit
+Fig. 5-2). The Telescope points and maneuvers maintenance.
+to new targets by rotating about its body axes.
+Pointing instruments use references to these Figure 5-3 shows some of these features.
+axes to aim at a target in space, position the SA,
+Major component subsystems of the SSM are:
+or change Telescope orientation in orbit.
+• Structures and mechanisms
+5.1 Support Systems Module
+• Instrumentation and communications
+The design features of the SSM include: • Data management
+• Pointing control
+• An outer structure of interlocking shells
+• Electrical power
+• Reaction wheels and magnetic torquers to
+• Thermal control
+maneuver, orient, and attitude stabilize the
+• Safing (contingency) system.
+Telescope
+• Two SAs to generate electrical power
+5.1.1 Structures and Mechanisms
+• Communication antennas
+Subsystem
+• A ring of Equipment Section bays that
+contain electronic components, such as The outer structure of the SSM consists of
+batteries, and communications equipment. stacked cylinders, with the aperture door on top
+(Additional bays are provided on the +V3 and the aft bulkhead at the bottom. Fitting
+side of the spacecraft to house OTA together are the light shield, the forward shell,
+electronics as described in para 5.2.4.) the SSM Equipment Section, and the aft
+• Computers to operate the spacecraft systems shroud/bulkhead – all designed and built by
+and handle data Lockheed Martin Missiles & Space (see Fig. 5-4).
++V3
+Aperture Door. The aperture door,
+approximately 10-ft (3 m) in diameter, covers
++V1
+the opening to the Telescope’s light shield. The
+SOLAR ARRAY
+door is made from honeycombed aluminum
+–V2 sheets. The outside is covered with solar-
+reflecting material, and the inside is painted
++V3
+black to absorb stray light.
+The door opens a maximum of 105 degrees from
++V2
+the closed position. The Telescope aperture
+allows for a 50-degree field of view (FOV)
+–V1
++V2 centered on the +V1 axis. Sun-avoidance sensors
+provide ample warning to automatically close
+–V3 the door before sunlight can damage the
+K70110-502
+Telescope’s optics. The door begins closing
+Fig. 5-2 Hubble Space Telescope axes
+5-2
+K9322-05M
+
+===== PAGE 3 =====
+HIGH GAIN ANTENNA
+EQUIPMENT BAY
+CREW
+HANDRAILS
+FORWARD
+SHELL
+APERTURE
+DIGITAL
+DOOR
+INTERFACE UNIT
+LIGHT SHIELD
+REACTION
+WHEEL ASSEMBLY
+MAGNETIC
+TORQUERS
+COMMUNICATION SYSTEM
+COMPUTER
+SOLAR ARRAY
+LOW GAIN
+ANTENNA
+UMBILICAL
+INTERFACE
+LATCH PIN
+ASSEMBLY
+SUN SENSORS (3) EQUIPMENT
+SECTION
+BATTERIES
+AFT
+AND CHARGE
+SHROUD
+CONTROLLER
+K70110-503
+ACCESS DOOR
+Fig. 5-3 Design features of Support Systems Module
+when the sun is within ± 35 degrees of the +V1
+LIGHT
+SHIELD
+APERTURE
+MAGNETIC
+axis and is closed by the time the sun reaches
+DOOR
+TORQUER (4)
+20 degrees of +V1. This takes no more than 60
+HIGH-GAIN ANTENNA (2)
+seconds.
+FORWARD SHELL
+The Space Telescope Operations Control Center
+(STOCC) can override the protective door-
+EQUIPMENT
+SECTION
+closing mechanism for observations that fall
+within the 20-degree limit. An example is
+observing a bright object, using the dark limb
+(edge) of the Moon to partially block the light.
+Light Shield. The light shield (see Fig. 5-4)
+blocks out stray light. It connects to both the
+aperture door and the forward shell. On the
+AFT SHROUD
+K70110-504 outer skin of the Telescope on opposite sides are
+latches to secure the SAs and HGAs when they
+Fig. 5-4 Structural components of Support Systems
+are stowed. Near the SA latches are scuff plates,
+Module
+5-3
+K9322-05M
+
+===== PAGE 4 =====
+large protective metal plates on struts that apart around the circumference of the forward
+extend approximately 30 in. from the surface of shell. The outer skin has two grapple fixtures
+the spacecraft. Trunnions lock the Telescope into next to the HGA drives, where the Shuttle’s
+the Shuttle cargo bay by hooking to latches in Remote Manipulator System can attach to the
+the bay. The light shield supports the forward Telescope. The forward shell also has handholds,
+Low Gain Antenna (LGA) and its communi- footholds, and a trunnion, which is used to lock
+cations waveguide, two magnetometers, and the Telescope into the Shuttle cargo bay.
+two sun sensors. Handrails encircle the light
+The forward shell is 13-ft (4 m) long and 10-ft
+shield, and built-in foot restraints support the
+(3 m) in diameter. It is machined from alumi-
+astronauts working on the Telescope.
+num plating, with external reinforcing rings and
+Figure 5-5 shows the aperture door and light internal stiffened panels. The rings are on the
+shield. The shield is 13-ft (4 m) long, with an outside to ensure clearance for the OTA inside.
+internal diameter of 10-ft (3 m). It is machined Thermal blankets cover the exterior.
+from magnesium, with a stiffened, corrugated-
+Equipment Section. This section is a ring of
+skin barrel covered by a thermal blanket.
+storage bays encircling the SSM. It contains
+Internally the shield has 10 light baffles, painted
+about 90 percent of the electronic components
+flat black to suppress stray light.
+that run the spacecraft, including equipment
+Forward Shell. The forward shell, or central serviced during extravehicular activities (EVA)
+section of the structure, houses the OTA main by Space Shuttle astronauts.
+baffle and the secondary mirror (see Fig. 5-6).
+The Equipment Section is a doughnut-shaped
+When stowed, the SAs and HGAs are latched
+barrel that fits between the forward shell and aft
+flat against the forward shell and light shield.
+shroud. This section contains 10 bays for
+Four magnetic torquers are placed 90 degrees
+equipment and two bays to support aft trunnion
+pins and scuff plates. As shown in Fig. 5-7,
+APERTURE
+DOOR
+LIGHT SHIELD
+HIGH GAIN
+STOWED
+ANTENNA MAST
+APERTURE DOOR
+HIGH GAIN
+HINGE SUPPORT
+APERTURE ANTENNAS
+INTEGRALLY FORWARD SHELL
+DOOR HINGE
+STIFFENED SKIN REINFORCING MAGNETIC
+HIGH GAIN TORQUERS
+RINGS
+MAGNESIUM
+ANTENNA LATCHES
+MONOCOQUE
+CREW AIDS
+SKIN
+INTERNAL
+BAFFLE RINGS
+STOWED
+SOLAR ARRAYS
+SOLAR ARRAY
+LIGHT SHIELD
+LATCHES
+ASSEMBLY/
+FORWARD SHELL HIGH-GAIN ANTENNA INTEGRALLY
+EQUIPMENT SECTION/
+ATTACH RING AND SOLAR ARRAY STIFFENED
+FORWARD SHELL
+SKIN PANELS
+LATCH SUPPORT RING
+INTERFACE RING
+K70110-505 K70110-506
+Fig. 5-5 Aperture door and light shield Fig. 5-6 Support Systems Module forward shell
+5-4
+K9322-05M
+
+===== PAGE 5 =====
+K70110-507
+6 7
+8 9 10
+2
+1 3 3 4 5
+10 10 –V2 –V2 –V2
+9 1
+2
+8
+Fig. 5-7 Support Systems Module Equipment Section bays and contents
++V3 –V3
+7
+3
+4 4
+6
+5
++V2
+5-5
+K9322-05M
+
+===== PAGE 6 =====
+going clockwise from the +V3 (top) position, the
+EQUIPMENT
+RADIAL SCIENCE INSTRUMENT DOORS
+SECTION/
+bays contain:
+AFT SHROUD
+AXIAL SCIENCE INSTRUMENT DOORS
+INTERFACE
++V3 RING
+1. Bay 8 – pointing control hardware
++V1
++V2
+2. Bay 9 – Reaction Wheel Assembly (RWA)
+3. Bay 10 – SI C&DH unit
+4. Unnumbered trunnion support bay REINFORCING RINGS
+5. Bay 1 – data management hardware
+6. Bay 2 through Bay 4 – electrical power
+CREW AIDS
+equipment
+INTEGRALLY STIFFENED
+SKIN PANELS
+7. Unnumbered trunnion support bay
+ELECTRICAL LOW GAIN ANTENNA
+UMBILICALS
+8. Bay 5 – communication hardware
+HONEYCOMB LAMINATE PANELS
+9. Bay 6 – RWA
+FLIGHT SUPPORT SYSTEM
+VENTS PIN SUPPORT BEAM
+10. Bay 7 – mechanism control hardware.
+FLIGHT SUPPORT SYSTEM PIN
+K70110-508
+The cross section of the bays is shaped like a
+Fig. 5-8 Support Systems Module aft shroud
+trapezoid, with the outer diameter (the door) –
+and bulkhead
+3.6-ft (1 m) – greater than the inner diameter –
+shroud. During maintenance or removal of an
+2.6-ft (0.78 m). The bays are 4-ft (1.2 m) wide
+instrument, interior lights illuminate the
+and 5-ft (1.5 m) deep. The Equipment Section is
+compartments containing the science
+constructed of machined and stiffened
+instruments. The shroud is made of aluminum,
+aluminum frame panels attached to an inner
+with a stiffened skin, internal panels and
+aluminum barrel. Eight bays have flat
+reinforcing rings, and 16 external and internal
+honeycombed aluminum doors mounted with
+longeron bars for support. It is 11.5-ft (3.5 m) long
+equipment. In Bays 6 and 9, thermal-stiffened
+and 14-ft (4.3 m) in diameter.
+panel doors cover the reaction wheels. A
+forward frame panel and aft bulkhead enclose The aft bulkhead contains the umbilical
+the SSM Equipment Section. Six mounts on the connections between the Telescope and the
+inside of the bulkhead hold the OTA. shuttle, used during launch/deployment and
+on-orbit maintenance. The rear LGA attaches to
+Aft Shroud and Bulkhead . The aft shroud (see
+the bulkhead, which is made of 2-in.-thick
+Fig. 5-8) houses the FPS containing the axial
+honeycombed aluminum panels and has three
+science instruments. It is also the location of the
+radial aluminum support beams.
+Corrective Optics Space Telescope Axial
+Replacement (COSTAR) unit. The shroud and bulkhead support a gas purge
+system that was used to prevent contamination
+The three FGSs and the Wide Field and Planetary
+of the science instruments before launch. All
+Camera 2 (WFPC2) are housed radially near the
+vents used to expel gases are light tight. Thus,
+connecting point between the aft shroud and
+stray light is prevented from entering the OTA
+SSM Equipment Section. Doors on the outside of
+focal plane.
+the shroud allow shuttle astronauts to remove
+and change equipment and instruments easily. Mechanisms. Along the SSM structure are
+Handrails and foot restraints for the crew run mechanisms that perform various functions,
+along the length and circumference of the including:
+5-6
+K9322-05M
+
+===== PAGE 7 =====
+• Latches to hold antennas and SAs science data is transmitted, and “Single Access”
+• Hinge drives to open the aperture door and specifies the type of antenna on the TDRS
+erect arrays and antennas satellite to which the data is sent.
+• Gimbals to move the HGA dishes
+High Gain Antennas. Each HGA is a parabolic
+• Motors to power the hinges and latches and
+reflector (dish) mounted on a mast with a two-
+to rotate arrays and antennas.
+axis gimbal mechanism and electronics to rotate
+it 100 degrees in either direction (see Fig. 5-9).
+There are nine latches: four for antennas, four
+General Electric designed and made the antenna
+for arrays, and one for the aperture door. They
+dishes. They are manufactured from
+latch and release using four-bar linkages and are
+honeycomb aluminum and graphite-epoxy
+driven by stepper motors called Rotary Drive
+facesheets.
+Actuators (RDA).
+Each antenna can be aimed with a one-degree
+There are three hinge drives, one for each HGA
+pointing accuracy. This accuracy is consistent
+and one for the door. The hinges also use an
+with the overall antenna beam width of over
+RDA. Both hinges and latches have hex-wrench
+four degrees. The antennas transmit over two
+fittings so an astronaut can manually operate
+frequencies: 2255.5 MHz or 2287.5 MHz (plus or
+the mechanism to deploy the door, antenna, or
+minus 10 MHz).
+array if a motor fails.
+Low Gain Antennas. The LGAs receive ground
+5.1.2 Instrumentation and
+commands and transmit engineering data. They
+Communications Subsystem
+are set 180 degrees apart on the light shield and
+This subsystem provides the communications aft bulkhead of the spacecraft. Each antenna is
+loop between the Telescope and the Tracking a spiral cone that can operate over a frequency
+and Data Relay Satellites (TDRS), receiving range from 2100 MHz to 2300 MHz.
+commands and sending data through the HGAs Manufactured by Lockheed Martin, the LGAs
+and LGAs. All information is passed through
+the Data Management Subsystem (DMS).
+HIGH GAIN
+ANTENNA
+The HGAs achieve a much higher RF signal
+gain, which is required, for example, when
+transmitting high-data-rate scientific data. These
+antennas require pointing at the TDRSs because
+of their characteristically narrow beam widths.
+TWIN-AXIS
+On the other hand, the LGAs provide spherical
+GIMBALS
+coverage (omnidirectional) but have a much
+lower signal gain. The LGAs are used for low-
+rate-data transmission and all commanding of
+the Telescope.
+S-Band Single Access Transmitter (SSAT).
+K70110-509
+The Telescope is equipped with two SSATs.
+“S-Band” identifies the frequency at which the Fig. 5-9 High Gain Antenna
+5-7
+K9322-05M
+
+===== PAGE 8 =====
+are used for all commanding of the Telescope The components are located in the SSM
+and for low-data-rate telemetry, particularly Equipment Section, except for one DIU stored
+during Telescope deployment or retrieval on in the OTA Equipment Section.
+orbit, or during safemode operations.
+The DMS receives, processes, and transmits five
+5.1.3 Data Management types of signals:
+Subsystem
+1. Ground commands sent to the HST systems
+The DMS receives communications 2. Onboard computer-generated or computer-
+commands from the STOCC and data from stored commands
+the SSM systems, OTA, and science 3. Scientific data from the SI C&DH unit
+instruments. It processes, stores, and sends 4. Telescope engineering status data for
+the information as requested. Subsystem telemetry
+components are: 5. System outputs, such as clock signals and
+safemode signals.
+• DF-224 computer (will be replaced on SM3A
+with the Advanced Computer)
+Figure 5-10 is the subsystem functional
+• Data Management Unit (DMU)
+diagram.
+• Four Data Interface Units (DIU)
+• Three engineering/science data recorders DF-224 Computer. The DF-224 computer is a
+• Two oscillators (clocks). general-purpose digital computer for onboard
+Fig. 5-10 Data Management Subsystem functional block diagram
+5-8
+K9322-05M
+
+===== PAGE 9 =====
+engineering computations. It executes stored Computer and reporting them to the ground.
+commands; formats status data (telemetry); Fast static random access memory is used in the
+performs all Pointing Control Subsystem (PCS) Advanced Computer to eliminate wait states
+computations to maneuver, point, and attitude and allow it to run at its full-rated speed.
+stabilize the Telescope; generates onboard
+The Advanced Computer measures 18.8 x 18 x 13
+commands to orient the SAs toward the Sun;
+inches (0.48 x 0.46 x 0.33 m) and weighs 70.5 lb
+evaluates the health status of the Telescope
+(32 kg). It will be located in Bay 1 of the SSM
+systems; and commands the HGAs. The
+Equipment Section (see Fig. 5-11).
+Advanced Computer will replace the DF-224 on
+SM3A and will assume its functions.
+Data Management Unit. The DMU links with
+the computer. It encodes data and sends
+Advanced Computer. The Advanced Computer
+messages to selected Telescope units and all
+is based on the Intel 80486 microchip. It operates
+DMS units, powers the oscillators, and is the
+20 times faster and has six times as much
+central timing source. The DMU also receives
+memory as the DF-224.
+and decodes all incoming commands, then
+The Advanced Computer was designed using transmits each processed command to be
+commercially developed components. A battery executed.
+of mechanical, electrical, radiation and thermal
+The DMU receives science data from the SI
+tests were performed at GSFC to assure its
+C&DH unit. Engineering data, consisting of
+survival in the space environment. A successful
+sensor and hardware status readings (such as
+flight test of the hardware was carried out
+temperature or voltages), comes from each
+aboard the space shuttle Discovery on STS-95 in
+Telescope subsystem. The data can be stored in
+October 1998.
+the onboard data recorders if direct telemetry
+The Advanced Computer is configured as three via a TDRS is unavailable.
+independent single-board computers. Each
+single-board computer (SBC) has two
+megabytes of fast static random access memory
+and one megabyte of non-volatile memory.
+The Advanced Computer communicates with
+the HST by using the direct memory access
+capability on each SBC through the Data
+Management Unit (DMU). Only one SBC may
+control the Telescope at a time. The other SBCs
+can be off, in an idle state, or performing internal
+tasks.
+Upon power on, each SBC runs a built-in self-
+test and then copies the operating software from
+slower non-volatile memory to faster random
+K70110-511
+access memory. The self-test is capable of
+diagnosing any problems with the Advanced
+Fig. 5-11 Advanced computer
+5-9
+K9322-05M
+
+===== PAGE 10 =====
+The DMU is an assembly of printed-circuit engineering or science data that cannot be
+boards, interconnected through a backplate and transmitted to the ground in real time. The
+external connectors. The unit weighs 83 lb (37.7 recorders, which are located in Equipment
+kg), measures 26 x 30 x 7 in. (60 x 70 x 17 cm), Section Bays 5 and 8, hold up to 12 billion bits
+and is attached to the door of Equipment of information. Two recorders are used in
+Section Bay 1 (see Fig. 5-12). normal operations; the third is a backup. Each
+recorder measures 12 x 9 x 7 in. (30 x 23 x 18
+Data Interface Unit. The four DIUs provide a
+cm) and weighs 20 lb (9 kg).
+command and data link between DMS and
+other Telescope electronic boxes. The DIUs Solid State Recorder. During SM2 a Solid State
+receive commands and data requests from the Recorder (SSR) was installed, replacing a reel-
+DMU and pass data or status information back to-reel tape recorder. A second state-of-the-art
+to the DMU. The OTA DIU is located in the OTA SSR will be installed during SM3A. This digital
+Equipment Section; the other units are in Bays recorder will replace one of the two remaining
+3, 7, and 10 of the SSM Equipment Section. As reel-to-reel recorders on HST. The Solid State
+a safeguard, each DIU is two complete units in Recorders have an expected on-orbit life of at
+one; either part can handle the unit’s functions. least eight years. They can record two data
+Each DIU measures 15 x 16 x 7 in. (38 x 41 x 18 streams simultaneously, allowing both science
+cm) and weighs 35 lb (16 kg). and engineering data to be captured on a single
+recorder. In addition, data can be recorded and
+Engineering/Science Data Recorders. The DMS
+played back at the same time.
+includes three data recorders that store
+The SSR has no reels or tape, and no moving
+parts to wear out and limit lifetime. Data is
+TOP COVER
+POWER SUPPLY NO. 2
+(WITH COMPRESSION PAD)
+(CDI DC-DC
+stored digitally in computer-like memory chips
+CONVERTER)
+until HST’s operators at GSFC command the
+PC BOARD
+STANDARD SSR to play it back. Although they are the same
+(5 X 7 in.)
+size as the reel-to-reel recorders, the SSRs can
+HEAT store over 10 times more data — 12 gigabits
+SHIELD
+CARD
+versus only 1.2 gigabits for the tape recorders
+PARTITION
+GUIDE
+(TYP)
+they replace.
+ENCLOSURE
+(DIP-BRAZED
+AL.)
+Oscillator. The oscillator provides a highly
+stable central timing pulse required by the
+MATRIX
+Telescope. It has a cylindrical housing 4 in. (10 cm)
+CONNECTOR
+in diameter and 9 in. (23 cm) long and weighs
+3 lb (1.4 kg). The oscillator and a backup are
+mounted in Bay 2 of the SSM Equipment
+INTERFACE
+POWER SUPPLY
+Section.
+CONNECTOR
+NO. 1
+COAX CONNECTOR (DMU DC-DC
+CONVERTER)
+5.1.4 Pointing Control Subsystem
+BOTTOM COVER
+K70110-512
+A unique PCS maintains Telescope pointing
+Fig. 5-12 Data Management Unit configuration
+stability and aligns the spacecraft to point to
+5-10
+K9322-05M
+
+===== PAGE 11 =====
+and remain locked on any target. The PCS is The MSS measures the Telescope’s orientation
+designed for pointing to within 0.01 arcsec and relative to Earth’s magnetic field. The system
+holding the Telescope in that orientation with consists of magnetometers and dedicated
+0.007-arcsec stability for up to 24 hours while electronic units that send data to the Advanced
+the Telescope continues to orbit the Earth at Computer and the Safemode Electronic
+17,500 mph. If the Telescope were in Los Assembly. Two systems are provided. Both are
+Angeles, it could hold a beam of light on a dime located on the front end of the light shield.
+in San Francisco without the beam straying
+Three RGAs are provided on the Telescope.
+from the coin’s diameter.
+Each assembly consists of a Rate Sensor Unit
+Nominally, the PCS maintains the Telescope’s (RSU) and an Electronics Control Unit (ECU).
+precision attitude by locating guide stars into An RSU contains two rate-sensing gyroscopes,
+two FGSs and controlling the Telescope to keep each measuring attitude rate motion about its
+it in the same position relative to these stars. sensitive axis. This output is processed by its
+When specific target requests require dedicated electronics, which are contained in
+repositioning the spacecraft, the pointing the ECU. Each unit has two sets of electronics.
+system selects different reference guide stars The RSUs are located behind the SSM Equipment
+and moves the Telescope into a new attitude. Section, next to the FHSTs in the aft shroud. The
+ECUs are located inside Bay 10 of the SSM
+The PCS encompasses the Advanced Computer,
+Equipment Section. The RGAs provide input to
+various attitude sensors, and two types of
+the PCS to control the orientation of the Tele-
+devices, called actuators, to move the spacecraft
+scope’s line of sight and to provide the attitude
+(see Fig. 5-13). It also includes the Pointing/
+reference when maneuvering the Telescope.
+Safemode Electronics Assembly (PSEA) and the
+Four of the original six rate gyros were replaced
+Retrieval Mode Gyro Assembly (RMGA); both
+during the First Servicing Mission. All six rate
+used by the spacecraft safemode system. See
+gyros are planned for replacement during
+para 5.1.7 for details.
+SM3A. Three of six gyroscopes are required to
+Sensors. The five types of sensors used by the
+continue the Telescope science mission.
+PCS are the Coarse Sun Sensors (CSS), the
+An FHST is an electro-optical detector that
+Magnetic Sensing System (MSS), the Rate Gyro
+locates and tracks a specific star within its FOV.
+Assemblies (RGA), the Fixed Head Star Trackers
+Three FHSTs are located in the aft shroud
+(FHST), and the FGSs.
+behind the FPS, next to the RSUs. STOCC uses
+The CSSs measure the Telescope’s orientation to
+star trackers as an attitude calibration device
+the Sun. They are used to calculate the initial
+when the Telescope maneuvers into its initial
+deployment orientation of the Telescope,
+orientation. The trackers also calculate attitude
+determine when to begin closing the aperture
+information before and after maneuvers to help
+door, and point the Telescope in special sun-
+the FGS lock onto guide stars.
+orientation modes during contingency
+Three FGSs, discussed in more detail in para 5.3,
+operations. Five CSSs are located on the light
+provide angular position with respect to the
+shield and aft shroud. CSSs also provide signals
+stars. Their precise fine-pointing adjustments,
+to the PSEA, located in Bay 8 of the SSM
+accurate to within a fraction of an arcsecond,
+Equipment Section.
+5-11
+K9322-05M
+
+===== PAGE 12 =====
+COARSE SUN SENSORS (2)
+MAGNETOMETER (2)
+FINE GUIDANCE
+SENSOR (3)
+RATE SENSOR
+UNIT (3)
+MAGNETIC
+TORQUERS (4)
+COARSE SUN
+SENSORS (2)
+REACTION WHEELS (4)
+COMPUTER
+EQUIPMENT
+FIXED HEAD
+SECTION
+STAR TRACKER (3)
+SCIENCE
+INSTRUMENTS
+BAY 8 – POINTING CONTROL AND INSTRUMENTS
+– RETRIEVAL MODE GYRO ASSEMBLY
+– POINTING AND SAFEMODE
+BAY 7 – MECHANISM CONTROL
+ELECTRONIC ASSEMBLY
++ V3
+8
+7 BAY 9 – REACTION WHEEL (2)
+BAY 6 – REACTION WHEEL
+NO. 3 FORWARD
+REACTION WHEEL ASSEMBLY (2)
+NO. 4 AFT
+NO. 1 FORWARD
+6 9
+RWA
+NO. 2 AFT
+RWA
+BAY 10 – SCIENCE
+INSTRUMENT
+CONTROL
+AND DATA
+5 10
+HANDLING
+– V2
++ V2
+4 1
+BAY 1 – DATA MANAGEMENT
+COMPUTER
+3 2
+LOOKING FORWARD
+– V3
+K70110-513
+Fig. 5-13 Location of Pointing Control Subsystem equipment
+5-12
+K9322-05M
+
+===== PAGE 13 =====
+pinpoint the guide stars. Two of the FGSs data in the Advanced Computer memory so it
+perform guide-star pointing, while the third is can be sent periodically to the FGS electronics,
+available for astrometry, the positional which are subject to single-event upsets (logic
+measurement of specific stars. state change) when transitioning through the
+South Atlantic Anomaly.
+Pointing Control Subsystem Software. PCS
+software accounts for a large percentage of the Actuators. The PCS has two types of actuators:
+flight code executed by the Hubble’s main RWAs and magnetic torquers. Actuators move
+computer. This software translates ground the spacecraft into commanded attitudes and
+targeting commands into reaction wheel torque provide required control torques to stabilize the
+profiles that reorient the spacecraft. All motion Telescope’s line of sight.
+of the spacecraft is smoothed to minimize jitter
+The reaction wheels work by rotating a large
+during data collection. The software also
+flywheel up to 3000 rpm or braking it to
+determines Telescope orientation, or attitude,
+exchange momentum with the spacecraft. The
+from FHST or FGS data and commands the
+wheel axes are oriented so that the Telescope
+magnetic torquer bars so that reaction wheel
+can provide science with only three wheels
+speeds are always minimized. In addition, the
+operating. Wheel assemblies are paired, two
+software provides various telemetry formats.
+each in Bays 6 and 9 of the SSM Equipment
+Since the Telescope was launched, major Section. Each wheel is 23 in. (59 cm) in diameter
+modifications have been made to the PCS. A and weighs about 100 lb (45 kg). Figure 5-14
+digital filtering scheme, known as Solar Array shows the RWA configuration.
+Gain Augmentation (SAGA) was incorporated
+Magnetic torquers create torque on the space-
+to mitigate the effect of any SA vibration or jitter
+craft and are primarily used to manage reaction
+on pointing stability. Software also was used to
+wheel speed. The torquers react against Earth’s
+improve FGS performance when the Telescope
+magnetic field. The torque reaction occurs in the
+is subjected to the same disturbances. This
+direction that reduces the reaction wheel speed,
+algorithm is referred to as the FGS Re-Centering
+managing the angular momentum.
+Algorithm.
+The magnetic torquers also provide backup
+Software is used extensively to increase Telescope
+control to stabilize the Telescope’s orbital
+robustness when hardware failures are
+attitude during the contingency modes, as
+experienced. Two additional software safemodes
+described in para 5.1.2. Each torquer, located
+have been provided. The spin-stabilized mode
+externally on the forward shell of the SSM, is 8.3
+provides pointing of the Telescope -V1 axis to the
+Sun with only two of the four RWAs operating.
+The other mode allows Sun pointing of the
+Telescope without any input from the RGA;
+RWA
+RWA
+magnetometer and CSS data is used to derive all
+reference information needed to maintain Sun
+pointing (+V3 and -V1 are options).
+K70110-514
+A further software change “refreshes” the FGS
+configuration. This is achieved by maintaining
+Fig. 5-14 Reaction Wheel Assembly
+5-13
+K9322-05M
+
+===== PAGE 14 =====
+ft (2.5 m) long and 3 in. (8 cm) in circumference into electricity. Energy will be stored in nickel-
+and weighs 100 lb (45 kg). hydrogen (NiH ) batteries and distributed by the
+2
+PCUs and PDUs to all Telescope components as
+Pointing Control Operation. To point precisely,
+shown in Fig. 5-15. The Telescope will not be
+the PCS uses the gyroscopes, reaction wheels,
+released until the batteries are fully charged.
+magnetic torquers, star trackers, and FGSs. The
+FGSs provide the precision reference point from Solar Arrays. The SA panels, discussed later in
+which the Telescope can begin repositioning. this section, are the primary source of electrical
+Flight software commands the reaction wheels power. Each array wing has a solar cell blanket
+to spin, accelerating or decelerating as required that converts solar energy into electrical energy.
+to rotate the Telescope toward a new target. Rate Electricity produced by the solar cells charges
+gyroscopes sense the Telescope’s angular the Telescope batteries.
+motion and provide a short-term attitude
+Each array wing has associated electronics.
+reference to assist fine pointing and spacecraft
+These consist of a Solar Array Drive Electronics
+maneuvers. The magnetic torquers reduce
+(SADE) unit, which transmits positioning
+reaction wheel speed.
+commands to the wing assembly; a Deployment
+As the Telescope nears the target area, star Control Electronics Unit, which controls the
+trackers locate preselected reference stars that drive motors extending and retracting the
+stand out brightly in that region of the sky. Once wings; and diode networks to direct the
+the star trackers reduce the attitude error below electrical current flow.
+60 arcsec, the two FGSs take over the pointing
+Batteries and Charge Current Controllers.
+duties. Working with the gyroscopes, the FGSs
+Developed for the 1990 deployment mission, the
+make possible pointing the Telescope to within
+Telescope’s batteries were NASA’s first flight
+0.01 arcsec of the target. The PCS can maintain
+NiH batteries. They provide the observatory
+2
+this position, wavering no more than 0.005
+with a robust, long-life electrical energy storage
+arcsec, for up to 24 hours to guarantee faint-
+system.
+object observation.
+Six NiH batteries support the Telescope’s
+2
+5.1.5 Electrical Power Subsystem
+electrical power needs during three periods:
+when demand exceeds SA capability, when
+Power for the Telescope and science
+the Telescope is in Earth’s shadow, and during
+instruments comes from the Electrical Power
+safemode entry. The batteries reside in SSM
+Subsystem (EPS). The major components are
+Equipment Section Bays 2 and 3. These units
+two SA wings and their electronics, six
+have extensive safety and handling provisions
+batteries, six Charge Current Controllers
+to protect the Shuttle and its astronauts. The de-
+(CCC), one Power Control Unit (PCU), and
+sign and operation of these batteries, along with
+four Power Distribution Units (PDU). All
+special nondestructive inspection of each cell,
+except the SAs are located in the bays around
+have allowed these units to be “astronaut-rated”
+the SSM Equipment Section.
+for replacement during a servicing mission. To
+During the servicing mission, the Shuttle will compensate for the effects of battery aging,
+provide the electrical power. After deployment, SM3A astronauts will install a Voltage/Tem-
+the SAs again begin converting solar radiation perature Improvement Kit (VIK) on each of
+5-14
+K9322-05M
+
+===== PAGE 15 =====
+COMMANDS
+POWER
+6
+POWER POWER
+SOLAR ARRAY
+5
+POWER
+4
+POWER
+3
+POWER
+2
+POWER
+POWER
+BATTERY
+NO. 1
+SOLAR ARRAY
+POWER
+POWER ELECTRONICS COMMANDS
+SOLAR ARRAY
+CONTROL
+COMMANDS
+MECHANISMS CONTROL
+COMMANDS UNIT
+TELEMETRY
+ASSEMBLY
+SOLAR ARRAY
+TELEMETRY
+SSM
+PWR
+POWER
+SA
+DISTR
+UNIT 1 SIs
+POWER
+2 OTA
+POWER
+3
+POWER
+4
+SI
+C&DH
+TELEMETRY
+ORBITER POWER
+(PREDEPLOYMENT)
+K70110-515
+Fig. 5-15 Electrical Power Subsystem functional block diagram
+Hubble’s six batteries. The VIK provides battery Fully charged, each battery contains more than
+thermal stability by precluding battery over- 75 amp-hours. This is sufficient energy to sustain
+charge when the HST enters safemode, effec- the Telescope in normal science operations mode
+tively lowering the Charge Current Controller for 7.5 hours or five orbits. The batteries provide
+(CCC) recharge current. an adequate energy reserve for all possible
+safemode contingencies and all enhancements
+Each battery consists of 22 cells in series along
+programmed into the Telescope since launch.
+with heaters, heater controllers, pressure
+measurement transducers and electronics, and Power Control and Distribution Units. The
+temperature-measuring devices and their PCU interconnects and switches current flowing
+associated electronics. Three batteries are among the SAs, batteries, and CCCs. Located in
+packaged into a module measuring roughly 36 Bay 4 of the Equipment Section, the PCU
+by 36 by 10 in. (90 x 90 x 25 cm) and weighing provides the main power bus to the four PDUs.
+about 475 lb (214 kg). Each module is equipped The PCU weighs 120 lb (55 kg) and measures
+with two large yellow handles that astronauts 43 x 12 x 8 in. (109 x 30 x 20 cm).
+use to maneuver the module in and out of the
+Four PDUs, located on the inside of the door to
+Telescope in space.
+Bay 4, contain the power buses, switches, fuses,
+The SAs recharge the batteries every orbit and monitoring devices for electrical power dis-
+following eclipse (the time in the Earth’s tribution to the rest of the Telescope. Two buses
+shadow). The recharge current is controlled by are dedicated to the OTA, science instruments,
+the CCCs. Each battery has its own CCC that and SI C&DH; two supply the SSM. Each PDU
+uses voltage-temperature measurements to measures 10 x 5 x 18 in. (25 x 12.5 x 45 cm) and
+control battery recharge. weighs 25 lb (11 kg).
+5-15
+K9322-05M
+
+===== PAGE 16 =====
+5.1.6 Thermal Control • Radiation shields inside the aft shroud doors
+and MLI blankets on the aft bulkhead and shroud
+Multilayer insulation (MLI) covers 80 percent of
+interiors to protect the science instruments
+the Telescope’s exterior, and supplemental
+• More than 200 temperature sensors and ther-
+electric heaters maintain its temperatures within
+mistors placed throughout the SSM, exter-
+safe limits. The insulation blankets are 15 layers
+nally and internally, to monitor individual
+of aluminized Kapton, with an outer layer of
+components and control heater operations.
+aluminized Teflon flexible optical solar reflector
+(FOSR). Aluminized or silvered flexible reflector Figure 5-16 shows the location and type of
+tape covers most of the remaining exterior. thermal protection used on the SSM. SM2
+These coverings protect against the cold of observations identified degradations of all of the
+space and reflect solar heat. In addition, MLI. Additional material will be installed
+reflective or absorptive paints are used. during SM3A to cover some of the degraded
+material and restore the external layer surface
+The SSM Thermal Control Subsystem (TCS)
+properties. The additional material has been
+maintains temperatures within set limits for the
+life-tested to an equivalent of 10 years.
+components mounted in the Equipment Section
+and structures interfacing with the OTA and The layer being added to the SSM Equipment
+science instruments. The TCS maintains safe Section is a composite-coated (silicone dioxide)
+component temperatures even for worst-case stainless steel layer, known as the New Outer
+conditions such as environmental fluctuations, Blanket Layer (NOBL). The light shield/
+passage from “cold” Earth shadow to “hot” forward shell material is Teflon with a scrim
+solar exposure during each orbit, and heat backing for durability.
+generated from equipment operation.
+5.1.7 Safing (Contingency)
+Specific thermal-protection features of the SSM
+System
+include:
+Overlapping or redundant Telescope equipment
+• MLI thermal blankets for the light shield and
+safeguards against any breakdown.
+forward shell
+Nonetheless, a contingency or Safing System
+• Aluminum FOSR tape on the aperture door
+exists for emergency operations. It uses many
+surface facing the sun
+pointing control and data management
+• Specific patterns of FOSR and MLI blankets
+components as well as dedicated PSEA
+on the exteriors of the Equipment Section bay
+hardware. This system maintains stable
+doors, with internal MLI blankets on the
+Telescope attitude, moves the SAs for maximum
+bulkheads to maintain thermal balance
+Sun exposure, and conserves electrical power by
+between bays
+minimizing power drain. The Safing System can
+• Efficient placement of equipment and use of
+operate the spacecraft indefinitely with no
+equipment bay space to match temperature
+communications link to ground control.
+requirements, such as placing heat-dissipat-
+During scientific observations (normal mode),
+ing equipment on the side of the Equipment
+the Safing System is relegated to monitor
+Section mostly exposed to orbit shadow
+automatically Telescope onboard functions. The
+• Silvered FOSR tape on the aft shroud and aft
+system sends Advanced-Computer-generated
+bulkhead exteriors
+5-16
+K9322-05M
+
+===== PAGE 17 =====
+ALUMINIZED FLEXIBLE OPTICAL SOLAR REFLECTOR (FOSR)
+90-DEG
+APERTURE
+MULTILAYER
+SILVERIZED FOSR
+DOOR
+INSULATION
+EQUIPMENT
+LIGHT FORWARD
+AFT SHROUD (MLI)
+SECTION
+SHIELD SHELL
+BLACK
+CHEMGLAZE
+ALUMINIZED FOSR
+ALUMINIZED SILVERIZED
+FOSR FOSR
++V
+1
+OPTICAL
+BLACK
+MLI
+MLI
+MLI MLI MLI
+FOSR
+90-DEG MLI
+K70110-516
+Fig. 5-16 Placement of thermal protection on Support Systems Module
+“keep-alive” signals to the PSEA that indicate malfunction before any science operations or
+all Telescope systems are functioning. Entry into normal functions can be resumed.
+the Safemode is autonomous once a failure is
+Since deployment of the Telescope in 1990, the
+detected.
+Safing System has seen additional
+The Safing System is designed to follow a improvements to increase its robustness to
+progression of contingency operating modes, survive hardware failures and still protect the
+depending on the situation aboard the Telescope. Paragraph 5.1.4 describes these
+Telescope. If a malfunction occurs and does not features.
+threaten the Telescope’s survival, the Safing
+For the modes described above, the Safing
+System moves into a Software Inertial Hold
+System operates through computer software. If
+Mode. This mode holds the Telescope in the last
+conditions worsen, the system turns over
+position commanded. If a maneuver is in
+control to the PSEA in Hardware Sun Point
+progress, the Safing System completes the
+Mode. Problems that could provoke this action
+maneuver, then holds the Telescope in that
+include any of the following:
+position, suspending all science operations.
+Only ground control can return to science
+• Computer malfunction
+operations from Safemode.
+• Batteries losing more than 50 percent of their
+charge
+If the system detects a marginal electrical power
+• Two of the three RGAs failing
+problem, or if an internal PCS safety check fails,
+• DMS failing.
+the Telescope enters the Software Sun Point
+Mode. The Safing System maneuvers the
+If these conditions occur, the Advanced
+Telescope so the SAs point toward the Sun to
+Computer stops sending keep-alive signals. This
+continuously generate solar power. Telescope
+is the “handshake” mechanism between the
+equipment is maintained within operating
+flight software and the PSEA.
+temperatures and above survival temperatures,
+anticipating a return to normal operations. The
+In the Hardware Sun Point Mode, the PSEA
+STOCC must intercede to correct the
+computer commands the Telescope and turns
+5-17
+K9322-05M
+
+===== PAGE 18 =====
+off selected equipment to conserve power. gyroscopes. These are lower quality rate sensors
+Components shut down include the than the RGAs because they are not intended
+Advanced Computer and, within two hours, for use during observations.
+the SI C&DH. Before this, a payload
+5.2 Optical Telescope Assembly
+(instruments) safing sequence begins and, if
+it has not already done so, the Telescope turns
+The OTA was designed and built by the Perkin-
+the SAs toward the Sun, guided by the CSSs.
+Elmer Corporation (Raytheon Optical Systems,
+The PSEA removes operating power from
+Inc.). Although the OTA is modest in size by
+equipment not required for Telescope
+ground-based observatory standards and has a
+survival.
+straightforward optical design, its accuracy –
+coupled with its place above the Earth’s
+Once ground control is alerted to a problem,
+atmosphere – renders its performance superior.
+NASA management of the STOCC convenes a
+failure analysis team to evaluate the problem
+The OTA uses a “folded” design, common to
+and seek the best and safest corrective action
+large telescopes, which enables a long focal
+while the Safing System maintains control of the
+length of 189 ft (57.6 m) to be packaged into a
+Telescope.
+small telescope length of 21 ft (6.4 m). (Several
+smaller mirrors in the science instruments are
+The failure analysis team is led by a senior
+designed similarly to lengthen the light path
+management representative from NASA/GSFC
+within the particular science instrument.) This
+with the authority not only to call upon the
+form of telescope is called a Cassegrain, and its
+expertise of engineers and scientists employed
+compactness is an essential component of an
+by NASA or its support contractors, but also
+observatory designed to fit inside the Shuttle
+to draft support from any organization
+cargo bay.
+previously affiliated with the Telescope
+Project. The failure analysis team is chartered
+Conventional in design, the OTA is
+to identify the nature of the anomaly and to
+unconventional in other aspects. Large
+recommend corrective action. This recom-
+telescopes at ground-based sites are limited in
+mendation is reviewed at a higher management
+their performance by the resolution attainable
+level of NASA/GSFC. All changes to the
+while operating under the Earth’s atmosphere,
+Telescope’s hardware and all software con-
+but the HST orbits high above the atmosphere
+figurations require NASA Level I concurrence
+and provides an unobstructed view of the
+as specified in the HST Level I Operations
+universe. For this reason the OTA was designed
+Requirements Document.
+and built with exacting tolerances to provide
+Pointing/Safemode Electronics and Retrieval near-perfect image quality over the broadest
+Mode Gyro Assemblies. The PSEA consists of possible region of the spectrum.
+40 electronic printed-board circuits with
+The OTA is a variant of the Cassegrain, called a
+redundant functions to run the Telescope, even
+Ritchey-Chretien, in which both the mirrors are
+in the case of internal circuit failure. It weighs
+hyperboloidal in shape (having a deeper
+86 lb (39 kg) and is installed in the Equipment
+curvature than a parabolic mirror). This form is
+Section Bay 8. A backup gyroscope package, the
+completely corrected for coma (an image
+RMGA, is dedicated for the PSEA and is also
+observation having a “tail”) and spherical
+located in Bay 8. The RMGA consists of three
+5-18
+K9322-05M
+
+===== PAGE 19 =====
+aberrations to provide an aplanatic system in light into the WFPC2. The remaining “science”
+which aberrations are correct everywhere in the field is divided among three axial science
+FOV. The only residual aberrations are field instruments, each receiving a quadrant of the
+curvature and astigmatism. Both of these are circular FOV. Around the outside of the science
+zero exactly in the center of the field and field, a “guidance” field is divided among the
+increase toward the edge of the field. These three FGSs by their own folding mirrors. Each
+2
+aberrations are easily corrected within the FGS receives 60 arcmin of field in a 90-degree
+instrument optics. For example, in the Faint sector. Figure 5-18 shows instrument/sensor
+Object Camera (FOC) there is a small telescope fields of view.
+designed to remove image astigmatism.
+The OTA hosts the science instruments and
+Figure 5-17 shows the path of a light ray from FGSs in that it maintains the structural support
+a distant star as it travels through the Telescope and optical-image stability required for these
+to the focus. Light travels down the tube, past instruments to fulfill their functions (see Fig.
+baffles that attenuate reflected light from 5-19). Components of the OTA are the primary
+unwanted bright sources, to the 94.5-in. (2.4-m) mirror, the secondary mirror, the FPS, and the
+primary mirror. Reflecting off the front surface OTA Equipment Section. Perkin-Elmer
+of the concave mirror, the light bounces back up Corporation designed and built all the optical
+the tube to the 12-in. (0.3-m)-diameter convex assemblies; Lockheed Martin built the OTA
+secondary mirror. The light is now reflected and equipment section.
+converged through a 23.5-in. (60-cm) hole in the
+primary mirror to the Telescope focus, 3.3 ft 5.2.1 Primary Mirror Assembly
+and Spherical Aberration
+(1.5 m) behind the primary mirror.
+Four science instruments and three FGSs share As the Telescope was put through its paces on
+the focal plane by a system of mirrors. A small orbit in 1990, scientists discovered its primary
+“folding” mirror in the center of the FOV directs mirror had a spherical aberration. The outer
+FINE GUIDANCE
+SENSORS (3)
+PRIMARY
+AXIAL SCIENCE
+APERTURE DOOR MIRROR
+SECONDARY MIRROR
+INSTRUMENTS (4)
+INCOMING LIGHT
+FOCAL PLANE
+STRAY-LIGHT SUPPORT
+(IMAGE FORMED HERE)
+BAFFLES SYSTEMS
+MODULE
+RADIAL SCIENCE
+INSTRUMENTS
+K70110-517
+Fig. 5-17 Light path for the main Telescope
+5-19
+K9322-05M
+
+===== PAGE 20 =====
++V3 AXIS
+FINE GUIDANCE SENSOR 2
+SPACE TELESCOPE
+IMAGING SPECTROGRAPH
+CORRECTIVE OPTICS
+SPACE TELESCOPE
+AXIAL REPLACEMENT
+OPTICAL CONTROL
+SENSOR (3)
+WFC
+#1 14.1 arcmin FINE
+GUIDANCE
+#2 #3
+SENSOR 1
+FINE
+FAINT OBJECT
+GUIDANCE
+CAMERA
+SENSOR 3
+NEAR INFRARED
+CAMERA AND
+MULTI-OBJECT
+SPECTROMETER
+2 DETECTORS,
+SEPARATE APERTURES
+WIDE FIELD AND PLANETARY CAMERA 2
+INCOMING IMAGE
+(VIEW LOOKING FORWARD
++V1 AXIS INTO PAGE)
+K70110-518
+Fig. 5-18 Instrument/sensor field of view
+edge of the 8-foot (2.4-m) primary mirror was This assembly provides the structural coupling
+ground too flat by a width equal to 1/50 the to the rest of the spacecraft through a set of
+thickness of a sheet of paper (about 2 microns). kinematic brackets linking the main ring to the
+After intensive investigation, the problem was SSM. The assembly also supports the OTA
+traced to faulty test equipment used to define baffles. Its major parts are:
+and measure mirror curvature. The optical
+• Primary mirror
+component of this test equipment was slightly
+• Main ring structure
+out of focus and, as a result, had shown the
+• Reaction plate and actuators
+mirror to be ground correctly. After the
+• Main and central baffles.
+discovery, Ball Aerospace scientists and
+engineers built the Corrective Optics Space
+Primary Mirror. The primary mirror blank, a
+Telescope Axial Replacement (COSTAR). The
+product of Corning Glass Works, is known as
+COSTAR was installed during the First
+ultralow-expansion (ULE) glass. It was chosen
+Servicing Mission in December 1993 and
+for its very low-expansion coefficient, which
+brought the Telescope back to its original
+ensures the Telescope minimum sensitivity to
+specifications.
+temperature changes. The mirror is of a
+“sandwich” construction: two lightweight
+The primary mirror assembly consists of the
+facesheets separated by a core, or filling, of glass
+mirror supported inside the main ring, which
+honeycomb ribs in a rectangular grid (see Fig.
+is the structural backbone of the Telescope, and
+5-21). This construction results in an 1800-lb
+the main and central baffles shown in Fig. 5-20.
+5-20
+K9322-05M
+
+===== PAGE 21 =====
+SECONDARY
+MIRROR
+ASSEMBLY GRAPHITE EPOXY
+METERING TRUSS
+CENTRAL BAFFLE
+SUPPORT
+FINE GUIDANCE
+SENSORS (3)
+FOCAL PLANE
+STRUCTURE
+AXIAL
+ALUMINUM
+SCIENCE
+MAIN BAFFLE
+INSTRUMENTS
+(4)
+ELECTRONIC BOXES
+PRIMARY MIRROR
+MAIN RING
+FIXED-HEAD
+STAR TRACKER
+RADIAL SCIENCE
+INSTRUMENT (1)
+K70110-519
+Fig. 5-19 Optical Telescope Assembly components
+PRIMARY MIRROR ASSEMBLY
+(818-kg) mirror instead of an 8000-lb solid-glass
+mirror.
+MAIN BAFFLE
+PRIMARY MIRROR
+Perkin-Elmer (now Raytheon Optical Systems,
+MIRROR MOUNT
+Inc.) ground the mirror blank, 8 ft (2.4 m) in
+ACTUATOR
+diameter, to shape in its large optics fabrication
+(TYPICAL)
+facility. When it was close to its final
+REACTION PLATE
+hyperboloidal shape, the mirror was transferred
+to Perkin-Elmer ’s computer-controlled
+CENTRAL
+BAFFLE polishing facility.
+MAIN RING
+After being ground and polished, the mirror
+SUPPORT SYSTEMS
+was coated with a reflective layer of aluminum
+MODULE ATTACHMENT
+BRACKETS
+K70110-520 and a protective layer of magnesium fluoride
+only 0.1 and 0.025 micrometer thick,
+Fig. 5-20 Primary mirror assembly
+5-21
+K9322-05M
+
+===== PAGE 22 =====
+MIRROR
+beam 15 in. (38 cm) thick, weighing 1200 lb
+CONSTRUCTION
+(545.5 kg), with an outside diameter of 9.8 ft
+FRONT
+FACESHEET
+(2.9 m) (see Fig. 5-22). It is suspended inside the
+SSM by a kinematic support.
+Reaction Plate. The reaction plate is a wheel of
+INNER
+EDGEBAND
+I-beams forming a bulkhead behind the main
+ring, spanning its diameter. It radiates from a
+LIGHTWEIGHT
+CORE
+central ring that supports the central baffle. Its
+primary function is to carry an array of heaters
+that warm the back of the primary mirror,
+OUTER
+maintaining its temperature at 70 degrees. Made
+EDGEBAND
+of lightweight, stiff beryllium, the plate also
+supports 24 figure-control actuators attached to
+REAR
+the primary mirror and arranged around the
+FACESHEET
+reaction plate in two concentric circles. These
+can be commanded from the ground, if
+necessary, to make small corrections to the
+shape of the mirror.
+THE MIRROR IS MADE OF CORNING CODE 7971
+ULTRA-LOW EXPANSION (ULE) SILICA GLASS
+K70110-521 Baffles. The baffles of the OTA prevent stray light
+from bright objects, such as the Sun, Moon, and
+Fig. 5-21 Primary mirror construction
+Earth, from reflecting down the Telescope tube
+respectively. The fluoride layer protects the to the focal plane. The primary mirror assem-
+aluminum from oxidation and enhances bly includes two of the three assembly baffles.
+reflectance at the important hydrogen emission
+Attached to the front face of the main ring, the
+line known as Lyman-Alpha. The reflective
+outer, main baffle is an aluminum cylinder 9 ft
+quality of the mirror is better than 70 percent at
+(2.7 m) in diameter and 15.7 ft (4.8 m) long.
+1216 angstroms (Lyman-Alpha) in the
+Internal fins help it attenuate stray light. The
+ultraviolet spectral range and better than 85
+central baffle is 10 ft (3 m) long, conical in shape,
+percent for visible light.
+The primary mirror is mounted to the main ring
+CENTRAL BAFFLE BRACKETS (5)
+RADIAL
+through a set of kinematic linkages. The
+CENTRAL
+I-BEAMS (15)
+RING
+linkages attach to the mirror by three rods that
+FIGURE CONTROL
+INTERCOSTAL
+ACTUATORS (24)
+penetrate the glass for axial constraint and by RIBS (48)
+MAIN RING
+three pads bonded to the back of the glass for
+lateral support.
+AXIAL
+MOUNTS
+(15)
+Main Ring. The main ring encircles the primary
+FLEXURE
+mirror; supports the mirror, the main baffle and
+MIRROR PADS
+MOUNTS
+(24)
+(15)
+central baffle, and the metering truss; and
+K70110-522
+integrates the elements of the Telescope to the
+spacecraft. The titanium ring is a hollow box
+Fig. 5-22 Main ring and reaction plate
+5-22
+K9322-05M
+
+===== PAGE 23 =====
+converging rays from f/2.35 to a focal ratio
+and attached to the reaction plate through a hole
+system prime focus of f/24 and sending them
+in the center of the primary mirror. It extends
+back toward the center of the primary mirror,
+down the centerline of the Telescope tube. The
+where they pass through the central baffle to the
+baffle interiors are painted flat black to
+focal point. The mirror is a convex hyperboloid
+minimize light reflection.
+12 in. (0.3 m) in diameter and made of Zerodur
+5.2.2 Secondary Mirror Assembly
+glass coated with aluminum and magnesium
+fluoride. Steeply convex, its surface accuracy is
+The Secondary Mirror Assembly cantilevers off
+even greater than that of the primary mirror.
+the front face of the main ring and supports the
+secondary mirror at exactly the correct position
+Ground command adjusts the actuators to align
+in front of the primary mirror. This position
+the secondary mirror to provide perfect image
+must be accurate within 1/10,000 in. whenever
+quality. The adjustments are calculated from
+the Telescope is operating. The assembly
+data picked up by tiny optical control system
+consists of the mirror subassembly, a light baffle,
+sensors located in the FGSs.
+and an outer graphite-epoxy metering truss
+support structure (see Fig. 5-23). The principal structural element of the Secondary
+Mirror Assembly is the metering truss, a cage with
+The Secondary Mirror Assembly contains the
+48 latticed struts attached to three rings and a
+mirror, mounted on three pairs of alignment
+central support structure for the secondary mirror.
+actuators that control its position and
+The truss, 16 ft (4.8 m) long and 9 ft (2.7 m) in
+orientation. All are enclosed within the central
+diameter, is a graphite, fiber-reinforced epoxy
+hub at the forward end of the truss support.
+structure. Graphite was chosen for its high
+stiffness, light weight, and ability to reduce the
+The secondary mirror has a magnification of
+structure’s expansiveness to nearly zero. This is
+10.4X, converting the primary-mirror
+vital because the secondary mirror must stay
+perfectly placed relative to the primary mirror,
+accurate to within 0.0001 in. (2.5 micrometers)
+BASE PLATE
+when the Telescope operates.
+ACTUATOR PAIR
+SHROUD SECONDARY MIRROR
+The truss attaches at one end to the front face
+of the main ring of the Primary Mirror
+SECONDARY
+MIRROR BAFFLE
+Assembly. The other end has a central hub that
+houses the secondary mirror and baffle along
+the optical axis. Aluminized mylar MLI in the
+truss compensates for temperature variations of
+up to 30 degrees Fahrenheit when the Telescope
+ACTUATOR
+is in Earth’s shadow so the primary and
+PAIR
+secondary mirrors remain aligned.
+CLAMP
+FLEXURE
+The conical secondary mirror subassembly light
+baffle extends almost to the primary mirror. It
+K70110-523
+reduces the stray bright-object light from
+Fig. 5-23 Secondary mirror assembly sources outside the Telescope FOV.
+5-23
+K9322-05M
+
+===== PAGE 24 =====
+5.2.3 Focal Plane Structure guiderails and latches at each instrument
+Assembly mounting location so Shuttle crews can easily
+exchange science instruments and other
+The FPS is a large optical bench that physically
+equipment in orbit.
+supports the science instruments and FGSs and
+aligns them with the image focal plane of the 5.2.4 OTA Equipment Section
+Telescope. The -V3 side of the structure, away
+The Equipment Section for the OTA is a large
+from the Sun in space, supports the FHSTs and
+semicircular set of compartments mounted
+RSUs (see Fig. 5-24). It also provides facilities for
+outside the spacecraft on the forward shell of
+on-orbit replacement of any instruments and
+the SSM (see Fig. 5-25). It contains the OTA
+thermal isolation between instruments.
+Electrical Power and Thermal Control
+The structure is 7 ft (2.1 m) by 10 ft (3.04 m) long Electronics (EP/TCE) System, Fine Guidance
+and weighs more than 1200 lb (545.5 kg). Electronics (FGE), Actuator Control Electronics
+Because it must have extreme thermal stability (ACE), Optical Control Electronics (OCE), and
+and be stiff, lightweight, and strong, the FPS is the fourth DMS DIU. The OTA Equipment
+constructed of graphite-epoxy, augmented with Section has nine bays: seven for equipment
+mechanical fasteners and metallic joints at storage and two for support. All bays have
+strength-critical locations. It is equipped with outward-opening doors for easy astronaut
+metallic mounts and supports for Orbital access, cabling and connectors for the
+Replacement Units (ORU) used during electronics, and heaters and insulation for
+maintenance. thermal control.
+The FPS cantilevers off the rear face of the main The EP/TCE System distributes power from the
+ring, attached at eight flexible points that adjust SSM EPS and the OTA system. Thermostats
+to eliminate thermal distortions. The structure regulate mirror temperatures and prevent mirror
+provides a fixed alignment for the FGSs. It has distortion from the cold of space. The electrical
+and thermal electronics also collect thermal
+PRIMARY MIRROR
+sensor data for transmission to the ground.
+MAIN RING
+FOCAL PLANE
+STRUCTURE
+The three FGE units provide power, commands,
+AXIAL SCIENCE
+INSTRUMENT
+and telemetry to each FGS. The electronics
+SCIENCE
+INSTRUMENT
+perform computations for the sensor and
+CONNECTOR
+PANEL
+interface with the spacecraft pointing system for
+effective Telescope line-of-sight pointing and
+stabilization. There is a guidance electronics
+assembly for each guidance sensor.
+V3
+RATE SENSING
+V1
+UNIT FOR RATE GYRO
+The ACE unit provides the command and
+ASSEMBLIES (3)
+CREW
+telemetry interface to the 24 actuators attached
+SYSTEM
+V2
+HANDLES
+to the primary mirror and to the six actuators
+SCIENCE INSTRUMENT
+FIXED-HEAD
+LATCHING MECHANISM
+STAR TRACKERS (3)
+attached to the secondary mirror. These
+K70110-524
+electronics select which actuator to move and
+monitor its response to the command.
+Fig. 5-24 Focal plane structure
+5-24
+K9322-05M
+
+===== PAGE 25 =====
+LOOKING FORWARD
+-V2
+J
+A
+-V3
+FINE GUIDANCE
+ACE
+DIU
+ELECTRONICS
+H B
+DATA INTERFACE UNIT
+ELECTRICAL POWER/ G
+C
+THERMAL CONTROL
+F
+ELECTRONICS
+D
+E OPTICAL
+CONTROL ELECTRONICS
+MULTILAYER
+INSULATION ON DOORS
+ACTUATOR
+FINE GUIDANCE
+CONTROL ELECTRONICS
+ELECTRONICS
+K70110-525
+Fig. 5-25 Optical Telescope Assembly Equipment Section
+Positioning commands go from the ground to apparent motion to an accuracy of 0.0028 arcsec.
+the electronics through the DIU. This is equivalent to seeing from New York City
+the motion of a landing light on an aircraft
+The OCE unit controls the optical control
+flying over San Francisco.
+sensors. These white-light interferometers
+When two sensors lock on a target, the third
+measure the optical quality of the OTA and send
+measures the angular position of a star, a
+the data to the ground for analysis. There is one
+process called astrometry. Sensor astrometric
+optical control sensor for each FGS, but the OCE
+functions are discussed in Section 4. During
+unit runs all control sensors. The DIU is an
+SM2 a re-certified FGS (S/N 2001) was installed
+electronic interface between the other OTA
+as a replacement in the HST FGS Bay 1. During
+electronics units and the Telescope command
+SM3A a re-certified FGS (S/N 2002) will be
+and telemetry system.
+installed in the HST FGS Bay 2.
+5.3 Fine Guidance Sensor
+5.3.1 Fine Guidance Sensor
+The three FGSs are located at 90-degree Composition and Function
+intervals around the circumference of the focal
+Each FGS consists of a large structure housing
+plane structure, between the structure frame
+a collection of mirrors, lenses, servos to locate
+and the main ring. Each sensor is 5.4 ft (1.5 m)
+an image, prisms to fine-track the image, beam
+long and 3.3 ft (1 m) wide and weighs 485 lb
+splitters, and four photomultiplier tubes, as
+(220 kg).
+shown in Fig. 5-26. The entire mechanism
+Each FGS enclosure houses a guidance sensor adjusts to move the Telescope into precise
+and a wavefront sensor. The wavefront sensors alignment with a target star. Each FGS has a
+2
+are elements of the optical control sensor used large (60 arcmin ) FOV to search for and track
+2
+to align and optimize the optical system of the stars, and a 5.0 arcsec FOV used by the detector
+Telescope. prisms to pinpoint the star.
+The Telescope’s ability to remain pointing at a The sensors work in pairs to aim the Telescope.
+distant target to within 0.005 arcsec for long The Guide Star Selection System, developed by
+periods of time is due largely to the accuracy of the Science Institute, catalogs and charts guide
+the FGSs. They lock on a star and measure any stars near each observation target to make it
+5-25
+K9322-05M
+
+===== PAGE 26 =====
+ENCLOSURE
+The FGS can move its line of sight anywhere
+ASPHERIC
+within its large FOV using a pair of star selector
+COLLIMATING
+MIRROR
+servos. Each can be thought of as an optical
+PINHOLE/LENS
+ASSEMBLY (4)
+gimbal: One servo moves in a north-south
+direction, the other east and west. They steer the
+2
+small FOV (5 arcsec ) of the FGS detectors to
+any position in the sensor field. Encoders within
+each servo system send back the exact coordinates
+STAR
+DOUBLET SELECTOR
+of the detector field centers at any point.
+LENS (4) MIRRORS
+CORRECTOR
+GROUP
+Because the exact location of a guide star may
+KOESTERS'
+DEVIATION
+PRISMS
+PRISM be uncertain, the star selector servos also can
+OPTICAL BENCH
+cause the detector to search the region around
+FILTERS (5)
+the most probable guide star position. It
+PICKOFF MIRROR
+K70110-526
+searches in a spiral pattern, starting at the center
+and spiraling out until it finds the guide star it
+Fig. 5-26 Cutaway view of Fine Guidance Sensor
+seeks. Then the detectors are commanded to go
+easier to find the target. First, one sensor
+into fine-track mode and hold the star image
+searches for a target guide star. After the first
+exactly centered in the FOV, while the star
+sensor locks onto a guide star, the second sensor
+selector servo encoders send information about
+locates and locks onto another target guide star.
+the position of the star to the spacecraft PCS.
+The guide stars, once designated and located,
+The detectors are a pair of interferometers,
+keep the image of the observation target in the
+called Koester ’s prisms, coupled to
+aperture of the selected science instrument.
+photomultiplier tubes (see Fig. 5-27). Each
+Each FGS uses a 90-degree sector of the
+detector operates in one axis, so two detectors
+Telescope’s FOV outside the central “science”
+are needed. Operating on the incoming
+field. This region of the FOV has the greatest
+wavefront from the distant guide star, the
+astigmatic and curvature distortions. The size of
+interferometers compare the wave phase at one
+the FGS’s FOV was chosen to heighten the
+edge of the Telescope’s entrance aperture with
+probability of finding an appropriate guide star,
+even in the direction of the lowest star
+COLLIMATOR
+FIRST STAR SELECTOR
+population near the galactic poles.
+REFRACTIVE GROUP
+OPTICAL
+TELESCOPE SECOND STAR
+ASSEMBLY SELECTOR
+An FGS “pickoff” mirror intercepts the BEAM
+SPLITTER
+incoming stellar image and projects it into the
+sensor ’s large FOV. Each FGS FOV has 60
+1ST PUPIL
+2
+KOESTERS' PRISM
+arcmin available. The guide star of interest
+PUPIL
+DOUBLET
+can be anywhere within this field, so the FGS
+PHOTOTUBE
+will look anywhere in that field to find it.
+ROTATED
+FIELD LENS
+After finding the star, the sensor locks onto it 90 DEG
+AND FIELD STOP
+and sends error signals to the Telescope,
+K70110-527
+telling it how to move to keep the star image
+perfectly still. Fig. 5-27 Optical path of Fine Guidance Sensor
+5-26
+K9322-05M
+
+===== PAGE 27 =====
+the phase at the opposite edge. When the phases built by British Aerospace, Space Systems –
+are equal, the star is exactly centered. Any phase have been scheduled for replacement because of
+difference shows a pointing error that must be their power loss from radiation exposure in
+corrected. space. However, as engineers put the Telescope
+through its paces in April 1990, they discovered
+Along the optical path from Telescope to
+two problems: a loss of focus and images that
+detector are additional optical elements that
+jittered briefly when the Telescope flew into and
+turn or fold the beam to fit everything inside the
+out of Earth’s shadow. The jitter problem was
+FGS enclosure, and to correct the Telescope’s
+traced to the two large SAs. Abrupt temperature
+astigmatism and field curvature. All optical
+changes, from -150 to 200 degrees Fahrenheit
+elements are mounted on a temperature-
+during orbit, cause the panels to distort twice
+controlled, graphite-epoxy composite optical
+during each orbit. As a temporary fix, engineers
+bench. created software that commanded the PCS to
+compensate for the jitter automatically. The
+5.3.2 Articulated Mirror System
+problem was mitigated during SM1 by the
+replacement of the old arrays with new ones
+Analysis of the FGS on-orbit data revealed that
+that had been modified to reduce thermal
+minor misalignments of the optical pupil
+swings of the bi-stems.
+centering on Koester’s prism interferometer in
+the presence of spherical aberration prevented
+5.4.1 Configuration
+the FGS from achieving its optimum
+The SAs are two large rectangular wings of
+performance. During the recertification of FGS
+retractable solar cell blankets fixed on a two-
+(S/N 2001), fold flat #3 in the radial bay module
+stem frame. The blanket unfurls from a cassette
+optical train was mechanized to allow on-orbit
+in the middle of the wing. A spreader bar at
+alignment of the pupil.
+each end of the wing stretches the blanket and
+Implementation of this system utilized existing
+maintains tension. For the replacement SAs
+signals and commands by rerouting them with
+delivered to the Telescope during the First
+a unique interface harness enhancement kit
+Servicing Mission, the spring-loaded roller
+(OCE-EK) interfacing the OCE, the DIU, and the
+assembly was replaced by a series of springs
+Fine Guidance System/Radial Bay Module
+connecting the spreader bar to the blanket. This
+(FGS/RBM). The OCE-EK was augmented with
+change eliminated the jitter induced into the
+the Actuator Mechanism Electronics (AME) and
+Telescope as it passed from eclipse (night) into
+the fold flat #3 Actuator Mechanism Assembly
+sunlight (day) each orbit.
+(AMA) located internal to the FGS/RBM.
+The wings are on arms that connect to a drive
+Ground tests indicate a substantial increase in
+assembly on the SSM forward shell at one end
+performance of the FGS with this innovative
+and to the secondary deployment mechanism
+design improvement.
+(blankets and bistems) on the other end. The
+5.4 Solar Array and Jitter
+total length of the cassette, arm, and drive is
+Problems
+15.7 ft (4.8 m) (see Fig. 5-28).
+From the beginning, in the late 1970s, the SAs
+Each wing has 10 panels that roll out from the
+– designed by the European Space Agency and
+cassette. The panels are made of 2438 solar cells
+5-27
+K9322-05M
+
+===== PAGE 28 =====
+mechanism assembly: a cassette drum to hold
+solar panels, a cushion to protect the blanket,
+SOLAR ARRAY DRIVE
+and motors and subassemblies. The assembly
+DEPLOYMENT ARM
+BISTEM CASSETTE
+rolls out the blanket, applies tension evenly so
+the blankets stretch, and transfers data and
+power along the wing assembly. The blanket
+PRIMARY
+can roll out completely or part way. The
+DEPLOYMENT
+MECHANISM
+secondary deployment mechanism also has a
+BISTEM manual override (see Fig. 5-29).
+WITH NEW
+THERMAL
+SHIELD
+A SA drive at the base of each mast rotates the
+SPREADER BISTEM CASSETTE
+BAR deployed array toward the Sun, turning in
+COMPENSATOR RAIL
+either direction. Each drive has a motor that
+K70110-528
+rotates the mast on command and a brake to
+Fig. 5-28 Solar Array wing detail
+keep the array in a fixed position with respect
+to the Telescope. The drive can move and lock
+attached to a glass-fiber/Kapton surface, with
+the SA into any position.
+silver mesh wiring underneath, covered by
+Each drive has a clamp ring that acts as a release
+another layer of Kapton. The blankets are less
+mechanism if opened. This allows a crew
+than 500 micrometers thick, so they roll up
+member to jettison the entire SA if necessary.
+tightly when the wings are stowed. Each wing
+weighs 17 lb (7.7 kg) and, at full extension, is
+Two electronics assemblies (boxes) – the Solar
+40 ft (12.1 m) long and 8.2 ft (2.5 m) wide.
+Array Deployment Electronics and the Solar
+Array Drive Electronics – control and monitor
+5.4.2 Solar Array Subsystems
+all functions of each SA. They provide the
+The SA subsystems include the primary and
+electronic interface to the other Telescope
+secondary deployment mechanisms, their
+systems and generate the commands for the
+drives, and associated electronics.
+primary and secondary deployment
+mechanisms and the SA drive.
+The primary deployment mechanism raises the
+SA mast from the side of the SSM to a standing
+position perpendicular to the Telescope. There
+FITTING FOR
+MANUAL DEPLOYMENT
+are two mechanisms, one for each wing. Each
+mechanism has motors to raise the mast and
+supports to hold it in place when erect.
+MAST
+An astronaut can raise the array mast manually
+if the drive power fails. Using a wrench fitting
+WING
+on the deployment drive, the astronaut hand-
+cranks the mast after releasing the latches.
+SECONDARY DRIVE
+Once the SA is raised, the secondary MECHANISM
+K70110-529
+deployment mechanism unfurls the wing
+blankets. Each wing has a secondary Fig. 5-29 Fitting for Solar Array manual deployment
+5-28
+K9322-05M
+
+===== PAGE 29 =====
+5.4.3 Solar Array Configuration EXTRAVEHICULAR ACTIVITY
+HANDLE REMOTE
+for Servicing Mission 3A
+A118 INTERFACE UNIT
+2 CENTRAL
+A118
+PROCESSOR
+A118
+The Solar Array wings will remain deployed MODULES
+4
+A118
+MEMORIES
+2 STANDARD
+during servicing. This will allow the Telescope’s
+A231
+INTERFACES
+batteries to remain fully charged during the
+A109
+mission and will not impact servicing activities.
+A120
+4 A211
+MEMORIES
+A117
+A230
+5.5 Science Instrument Control A115 A300
+A113
+A111
+and Data Handling Unit
+A210
+The SI C&DH unit keeps all science instrument
+systems synchronized. It works with the DMU
+REMOTE CONTROL UNIT/
+INTERFACE UNIT SCIENCE DATA
+to process, format, temporarily store on the data
+FORMATTER
+CONTROL UNIT/
+recorders, or transmit all science and engineer-
+SCIENCE DATA'
+POWER CONTROL
+FORMATTER
+UNIT
+ing data created by the instruments to the
+BUS COUPLER UNIT A240
+ORBITAL REPLACEMENT
+ground. Fairchild Camera and Instrument Cor-
+UNIT TRAY
+K70110-530
+poration and IBM built this unit.
+Fig. 5-30 Science Instrument Control and Data
+Handling unit
+5.5.1 Components
+The SI C&DH unit is a collection of electronic
+control specific instruments and analyze and
+components attached to an ORU tray mounted
+manipulate the collected data.
+on the door of Bay 10 in the SSM Equipment
+Section (see Fig. 5-30). Small Remote Interface
+The memory stores operational commands
+Units (RIU), also part of the system, provide the
+for execution when the Telescope is not in
+interface to individual science instruments.
+contact with the ground. Each memory unit
+Components of the SI C&DH unit are the NASA
+has five areas reserved for commands and
+Standard Spacecraft Computer (NSCC-I), two
+programs unique to each science instru-
+standard interface circuit boards for the com-
+ment. The computer can be reprogrammed
+puter, two control units/science data formatter
+from the ground for future requests or for
+units, two CPU modules, a PCU, two RIUs, and
+working around failed equipment.
+various memory, data, and command commu-
+nications lines (buses) connected by couplers. Standard Interface Unit. The standard in-
+The SI C&DH components are redundant so the terface board is the communications bridge
+system can recover from any single failure. between the computer and the CU/SDF.
+NASA Computer. The NSSC-I has a CPU and Control Unit/Science Data Formatter. The
+eight memory modules, each holding 8,192 heart of the SI C&DH unit is the CU/SDF.
+eighteen-bit words. One embedded software It formats and sends all commands and
+program (the “executive”) runs the computer. It data to designated destinations such as the
+moves data, commands, and operation pro- DMU of the SSM, the NASA computer, and
+grams (called applications) for individual sci- the science instruments. The unit has a mi-
+ence instruments in and out of the processing croprocessor for control and formatting
+unit. The application programs monitor and functions.
+5-29
+K9322-05M
+
+===== PAGE 30 =====
+The CU/SDF receives ground commands, data and science data back to the SI C&DH unit. A
+requests, science and engineering data, and coupler attaches the bus to each remote unit.
+system signals. Two examples of system signals This isolates the module if the RIU should fail.
+are “time tags,” clock signals that synchronize The SI C&DH coupler unit is on the ORU tray.
+the entire spacecraft, and “processor interface
+5.5.2 Operation
+tables,” or communications codes. The CU/SDF
+transmits commands and requests after
+The SI C&DH unit handles science instrument
+formatting them so that the specific destination
+system monitoring (such as timing and system
+unit can read. For example, ground commands
+checks), command processing, and data
+and SSM commands are transmitted with
+processing.
+different formats. Ground commands use 27-bit
+words, and SSM commands use 16-bit words.
+System Monitoring. Engineering data tells the
+The formatter translates each command signal
+monitoring computer whether instrument
+into a common format. The CU/SDF also
+systems are functioning. At regular intervals,
+reformats and sends engineering and science
+varying from every 500 milliseconds to every 40
+data. Onboard analysis of the data is an NSSC-I
+seconds, the SI C&DH unit scans all monitoring
+function.
+devices for engineering data and passes data to
+the NSCC-I or SSM computer. The computers
+Power Control Unit. The PCU distributes and
+process or store the information. Any failure
+switches power among components of the SI
+indicated by these constant tests could initiate
+C&DH unit. It conditions the power required by
+a “safing hold” situation (see para 5.1.7), and
+each unit. For example: The computer memory
+thus a suspension of science operations.
+boards typically need +5 volts, -5 volts, and +12
+volts; the CU/SDF, on the other hand, requires
+Command Processing. Figure 5-31 shows the
++28 volts. The PCU ensures that all voltage
+flow of commands within the SI C&DH unit.
+requirements are met.
+Commands enter the CU/SDF (bottom right in
+the drawing) through the SSM Command DIU
+Remote Interface Units. RIUs transmit
+(ground commands) or the DIU (SSM
+commands, clock and other system signals, and
+commands). The CU/SDF checks and reformats
+engineering data between the science
+the commands, which then go either to the RIUs
+instruments and the SI C&DH unit. The RIUs
+or to the NSCC-I for storage. “Time-tagged”
+do not send science data. There are six RIUs in
+commands, stored in the computer’s memory
+the Telescope: five attached to the science
+(top right of drawing), also follow this process.
+instruments and one dedicated to the CU/SDF
+and PCUs in the SI C&DH unit. Each RIU can
+Each command is interpreted as “real time,” as
+be coupled with up to two expander units.
+if the SI C&DH just received it. Many
+commands actually are onboard stored
+Communications Buses. The SI C&DH unit
+commands activated by certain situations. For
+contains data bus lines that pass signals and
+example, when the Telescope is positioned for
+data between the unit and the science
+a programmed observation using the Space
+instruments. Each bus is multiplexed: one line
+Telescope Imaging Spectrograph, that program
+sends system messages, commands, and
+is activated. The SI C&DH can issue certain
+engineering data requests to the module units,
+requests to the SSM, such as to execute a limited
+and a reply line transmits requested information
+5-30
+K9322-05M
+
+===== PAGE 31 =====
+REMOTE
+MODULES
+SCIENCE SCIENCE
+INSTRUMENT INSTRUMENT
+UNIQUE UNIQUE
+MEMORY MEMORY
+REMOTE
+MODULES STORED
+SCIENCE
+STORED
+COMMAND INSTRUMENT
+COMMAND
+UNIQUE
+OUTPUT
+MEMORY
+MEMORY
+BUFFER
+REMOTE
+MODULES
+SCIENCE SCIENCE
+INSTRUMENT INSTRUMENT
+UNIQUE UNIQUE
+MEMORY MEMORY
+NASA STANDARD SPACECRAFT COMPUTER TIME TAGS & COMMANDS
+REMOTE MODEL-I AND STANDARD INTERFACE
+COMMANDS DATA MANAGEMENT DATA MANAGEMENT DATA MANAGEMENT
+MODULES
+TO SCIENCE INSTRUMENTS 1-5 COMPUTER COMMANDS
+UNITS 4 AND 5 UNITS 6 AND 7
+UNIT 1
+REMOTE
+MODULES
+SUPPORT SYSTEMS
+MODULE PROCESSOR
+WORD ORDER,
+INTERFACE TABLE
+TIME TAG, AND
+WORDS
+PARITY CHECKS FROM
+COMMAND
+DATA
+SUPERVISORY BUS
+INTERFACE
+PARITY AND
+REFORMAT TYPE CODE
+27-BIT COMMANDS
+CHECKS
+CU/SDF TO PARITY AND
+REMOTE
+COMMAND CONTROL CU/SDF WORD ORDER 16-BIT COMMANDS
+MODULES
+PROCESSING LOGIC CHECKS
+FROM
+CONTROL UNIT/SCIENCE DATA FORMATTER (CU/SDF) DATA
+TO POWER INTERFACE
+CONTROL UNIT UNIT
+K70110-531
+Fig. 5-31 Command flow for Science Instrument Control and Data Handling unit
+number of pointing control functions to make (Reed-Solomon and pseudo-random noise) can
+small Telescope maneuvers. be added to the data as options. Figure 5-32
+shows the flow of science data in the Telescope.
+Science Data Processing. Science data can come
+from all science instruments at once. The CU/
+5.6 Space Support Equipment
+SDF transfers incoming data through computer
+memory locations called packet buffers. It fills The Hubble Space Telescope was designed to be
+each buffer in order, switching among them as maintained, repaired, and enhanced while in
+the buffers fill and empty. Each data packet goes orbit, extending its life and usefulness. For
+from the buffer to the NSCC-I for further servicing, the Space Shuttle will capture and
+processing, or directly to the SSM for storage in position the Telescope vertically in the aft end of
+the data recorders or transmission to the the cargo bay, and the crew will perform
+ground. Data returns to the CU/SDF after maintenance and replacement tasks. The Space
+computer processing. When transmitting, the Support Equipment (SSE) to be used during the
+CU/ SDF must send a continuous stream of mission provides a maintenance platform to hold
+data, either full packet buffers or empty buffers the Telescope, provides electrical support of the
+called filler packets, to maintain a synchronized Telescope during servicing, and provides storage
+link with the SSM. Special checking codes for replacement components known as ORUs.
+5-31
+K9322-05M
+
+===== PAGE 32 =====
+NASA STANDARD SPACECRAFT COMPUTER MODEL-I
+DATA LOGS AND PROCESSED SCIENCE DATA AND STANDARD INTERFACES
+DIRECT MEMORY ACCESS 14
+DIRECT MEMORY DIRECT MEMORY
+CONTROL WORDS
+NASA MODEL-I COMPUTER CONTROL WORDS
+ACCESS 8 ACCESS 3
+DIRECT MEMORY ACCESS 3
+SCIENCE DATA BIT STREAM
+DIRECT MEMORY ACCESS 5
+FROM
+END OF PERIOD
+CENTRAL UNIT/
+CONTROL SCIENCE DATA
+CONTROL COMMANDS
+FORMATTER
+LOGIC
+COMMAND SCIENCE DATA PACKET SEGMENTS TO
+CONTROL REED-SOLOMON CHECKBIT SEGMENTS
+PROCESSING RAW SCIENCE DATA DATA
+(ONLY IF REED-SOLOMON SELECTED) ENCODING (ONLY IF PN MANAGEMENT
+PN CODE
+ENCODING SELECTED) UNIT
+CONTROL UNIT/SCIENCE
+DATA FORMATTER LOGIC
+INPUT SELECTION LOGIC PACKET
+BUFFER RAW OR PACKETIZED DATA CONTROL
+SCIENCE INSTRUMENTS SWITCH
+1
+SCIENCE DATA
+ANCILLARY DATA
+TIME TAG
+RAW
+SCIENCE
+CONTROL UNIT/
+FORMAT REED -
+SCIENCE DATA CONTROL PSEUDORANDOM
+RAM AND SOLOMON
+FORMATTER NOISE CODE
+SWITCH ENCODER
+DATA ROM TIMER GENERATOR
+TIME TAG
+DESTINATION
+SWITCH
+(1 PER SCIENCE
+PACKET INSTRUMENT) FILLER
+BUFFER
+PACKETS
+2
+CONTROL UNIT/SCIENCE
+DATA FORMATTER
+K70110-532
+Fig. 5-32 Flow of science data in the Hubble Space Telescope
+The major SSE items used for the Servicing up to a horizontal position. A closed-circuit
+Mission 3A are the Flight Support System television camera mounted to the FSS helps
+(FSS) and the ORU Carrier (ORUC). astronauts guide the Telescope onto the ring.
+Additionally, crew aids and tools will be used Three remote-controlled latches on the ring grab
+during servicing. and hold three towel-rack-like pins on the rear
+of the Telescope. A remote-controlled electrical
+5.6.1 Flight Support System
+umbilical connector on the FSS engages the
+Telescope, providing it with orbiter power
+The FSS provides the platform that holds the
+through the FSS. This power helps relieve the
+Telescope during servicing (see Fig. 5-33). The
+drain on the Telescope’s batteries during the
+FSS has been used in different configurations for
+mission. Radio communications provide
+the HST First and Second Servicing Missions,
+telescope telemetry data and control.
+the Solar Maximum Repair Mission, and the
+Upper Atmospheric Research Satellite Deploy
+Once the Telescope is berthed to the ring (see
+Mission. The FSS consists of two major
+Fig. 5-34), the FSS can pivot (tilt) or rotate the
+components: a horseshoe-shaped cradle and a
+Telescope. This positions the appropriate region
+supporting latch beam providing a structural
+of the Telescope for access during extravehicular
+and electrical interface with the Shuttle. A
+activity. Additionally, the ring can pivot the
+circular ring called the Berthing and Positioning
+Telescope to an appropriate attitude for orbiter
+System (BAPS) interfaces with the Telescope,
+reboost.
+allowing it to pivot or rotate during the mission.
+During the first EVA, crew members will install
+The BAPS ring is pivoted down and locked for the BAPS Support Post (BSP). The BSP provides
+liftoff. During the mission, the ring is pivoted an additional linkage to support and isolate the
+5-32
+K9322-05M
+
+===== PAGE 33 =====
+K9322_203
+Fig. 5-33 Flight Support System configuration
+Telescope during EVAs and for any orbital 5.6.2 Orbital Replacement Unit
+reboosts. The BSP will remain in position for Carrier
+landing.
+An ORUC is used to carry replacements into
+Astronauts remotely control all FSS mechanisms
+orbit and to return replaced units to Earth. The
+– berthing latches, umbilical connector, pivoter,
+carrier consists of a Spacelab pallet outfitted
+BSP lock, rotator, and ring down-lock – from the
+with shelves and protective enclosures to hold
+orbiter’s aft flight deck, providing the crew
+the replacement units (see Fig. 5-35). Items on
+maximum flexibility. Besides being fully
+the ORUC for SM3A include (1) the Advanced
+electrically redundant, each mechanism
+Computer and two spare VIKs in the LOPE and
+contains manual overrides and backups to
+(2) a Solid State Recorder, an S-Band Single
+ensure mission success and astronaut safety.
+Access Transmitter, the Rate Sensor Units, and
+associated flight harnesses in the COPE.
+The FGS will be transported in the FGS
+SPACE
+Scientific Instrument Protective Enclosure
+TELESCOPE
+(FSIPE). A spare Advanced Computer, a spare
+Rate Sensor Unit, and Multi-Layer Insulation
+BERTHING AND
+POSITIONING
+RING patches will be carried in the Axial Scientific
+Instrument Protective Enclosure (ASIPE). The
+NOBL will be carried in a NOBL Protective
+Enclosure (NPE).
+FLIGHT SUPPORT SYSTEM
+K70110-534
+All ORUs and scientific instruments are carried
+Fig. 5-34 Flight Support System Berthing and
+within protective enclosures to provide them a
+Positioning System ring pivoted up with
+Telescope berthed benign environment throughout the mission.
+5-33
+K9322-05M
+
+===== PAGE 34 =====
+K9322_204
+Fig. 5-35 Orbital Replacement Unit Carrier
+The enclosures protect the instruments from LOPE contains Transport Modules that are
+contamination and maintain the temperature of designed to custom fit each ORU. The transport
+the instruments or ORUs within tight limits. modules have foam or Visco-Elastic Material
+that surrounds the ORU and isolates it from
+Instruments are mounted in the enclosures
+launch and landing vibration environments.
+using the same manually driven latch system
+that holds instruments in the Telescope. The During the change-out process, replaced
+science instruments are stored temporarily in
+ASIPE and FSIPE are mounted to the pallet on
+a spring system that reduces the level of the ORUC. A typical change-out begins with
+vibration the instruments receive, especially an astronaut removing the old instrument
+from the Telescope and attaching it to a
+during liftoff and landing.
+bracket on the ORUC. The astronaut then
+The other ORUs are carried in an additional
+removes the new instrument from its
+enclosure called the Large ORU Protective
+protective enclosure and installs it in the
+Enclosure (LOPE). The enclosure also provides
+Telescope. Finally, the astronaut places the old
+contamination and thermal control, though not
+instrument in the appropriate protective
+to such stringent requirements as the SIPE. The
+enclosure for return to Earth.
+5-34
+K9322-05M
+
+===== PAGE 35 =====
+The ORUC receives power for its TCS from the as on the FGS. Another tool is the Portable Foot
+FSS. The carrier also provides temperature Restraint (PFR), shown in Fig. 5-36.
+telemetry data through the FSS for readout in
+While the astronauts work, they use tethers to
+the Shuttle and on the ground during the
+hook tools to their suits and tie replacement
+mission.
+units to the Telescope. Each crew member has
+5.6.3 Crew Aids a ratchet wrench to manually crank the antenna
+and array masts if power for the mast drives
+Astronauts perform extravehicular activities
+fails. A power wrench also is available if hand-
+using many tools to replace instruments and
+cranking is too time consuming. Other hand
+equipment, to move around the Telescope and
+tools include portable lights and a jettison
+the cargo bay, and to operate manual override
+handle, which attach to sockets on the aperture
+drives. Tools and equipment, bolts, connectors,
+door and to SA wings so the crew can push the
+and other hardware were standardized not only
+equipment away from the Telescope.
+for the Telescope but also between the Telescope
+and the Shuttle. For example, grappling
+receptacles share common features. LOCK
+YAW CONTROL
+To move around the Telescope, the crew uses
+225 ft of handrails encircling the spacecraft. For PITCH CONTROL
+A
+visibility, the rails are painted yellow. In
+addition, the crew can hold onto guiderails,
+ELEVATION
+A
+CONTROL
+trunnion bars, and scuff plates fore and aft.
+K70110-536
+The astronauts can install portable handhold
+plates where there are no permanent holds, such Fig. 5-36 Portable Foot Restraint
+5-35
+K9322-05M

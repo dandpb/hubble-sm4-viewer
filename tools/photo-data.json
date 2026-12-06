@@ -1,0 +1,84 @@
+{
+  "photo": "reference/commons-02.jpg",
+  "note": "STS-125 on-orbit photograph (NASA, public domain). Every number below is a measurement setting of tools/photo-check.mjs, not a result. Windows, bands and thresholds were read off the photograph; the features inside them are detected automatically.",
+  "size": [1920, 1276],
+  "thresholds": {
+    "bulkhead": 150,
+    "edgeLevels": [8, 20],
+    "edgeRun": 18,
+    "solidLevel": 25,
+    "ambiguityPx": 6,
+    "protrusionPx": 12,
+    "hardwarePx": 8,
+    "shadowWindow": 60,
+    "shadowSkip": 4,
+    "shadowTail": 12,
+    "shadowMargin": 5,
+    "shadowRun": 3,
+    "shadowNear": 16,
+    "arrayDelta": 12,
+    "arrayFill": 0.25,
+    "arrayMinArea": 2000,
+    "lga": 45,
+    "lgaVar": 60,
+    "lgaMinArea": 1500,
+    "logo": 40,
+    "logoMinArea": 300,
+    "fhst": 60,
+    "fhstMinArea": 300
+  },
+  "shadowWhy": "A station is measurable only if the photograph shows the hull contour there. The detector accepts the first row whose following 18 rows are solid hull, so an edge that is a lit and shadow boundary inside the hull, or the edge of a piece of hardware standing off the hull, is accepted as a contour that is not one. Such a station is recognised from the photograph alone: outward of the detected edge, past the 4-row halo of the 5x5 mean, the window of 60 rows must not hold a run of 3 or more rows brighter than the local sky (the median of the outermost 12 rows of that window) by more than 5 levels, and that run has to start within 16 px of the edge: material further out is a separate object, and the comparison is against the hull contour, not against the outline of everything in the column. The rule was added after the first full run, when the two largest deviations (x = 200 and x = 210 on the lower edge) turned out to sit where the photograph shows material between the detected edge and the sky. The stations it removes and the deviation each of them had are published in docs/VERIFICATION.md and in the JSON report, so the effect of the rule is visible. The camera fit keeps using them, and that is a measured decision, not a robust-statistics argument: the report publishes the same measurement with these stations removed from the fit (`fitAblation`), where the camera moves and the landmark gate fails. Tolerances are unchanged. The report also publishes how the gate depends on the five constants of this rule (`sensitivity`), because the chosen margin sits close to the value at which the gate would fail.",
+  "windows": {
+    "bulkhead": [1165, 350, 1325, 760],
+    "lga": [310, 470, 450, 620],
+    "logo": [255, 490, 335, 660],
+    "fhstA": [980, 562, 1078, 628],
+    "fhstB": [991, 435, 1082, 490],
+    "fhstR": [948, 500, 995, 545],
+    "fhstWhy": "Each window is the bounding box of one aperture in the photograph plus a small margin. Wider windows caught the dark axial bands that run along the aft shroud above and below the apertures, and the shadow that lies against the lower right of the -V2 oval; both merge with the aperture and inflate its detected box (the -V2 oval came out 16 % too large). The -V2 oval touches the dark stripe above it and a dark seam on each side, so its left, right and top edges are stopped by the window and reported as window-limited; its bottom edge borders the light panel and is measured.",
+    "arrayTop": [470, 60, 1110, 330],
+    "arrayTopSkip": [[780, 880]],
+    "arrayBottom": [470, 830, 1110, 1070]
+  },
+  "fit": {
+    "step": 10,
+    "topBand": [330, 480],
+    "botBand": [660, 790],
+    "skyRows": 20,
+    "neighbourhood": 40,
+    "fitRanges": [[240, 480], [900, 1200]],
+    "checkRanges": [[200, 1200]],
+    "ellipseWeight": 2,
+    "arrayWeight": 0,
+    "arrayWhy": "The photographed wing boxes cannot set the camera: the +V2 box is clipped by its detection window and the two wings differ by 27 px in width, which no rigid model can match. The camera is fitted to the documented hull geometry (bulkhead disc and hull silhouette); the wings are measured and reported, not fitted.",
+    "distance0": 60,
+    "priorSigma": { "px": 400, "py": 400, "s": 0.25, "d": 25 },
+    "exclude": {
+      "top": [[530, 880]],
+      "bot": [[290, 390], [640, 880]]
+    }
+  },
+  "tolerances": {
+    "silhouetteMetres": 0.1,
+    "landmarkMetres": 0.05,
+    "toneRank": 0.8
+  },
+  "sun": [150, -30],
+  "tone": [
+    { "id": "light shield blanket", "kind": "hull", "phi": 180, "z": 11.9, "win": 20 },
+    { "id": "forward shell blanket", "kind": "hull", "phi": 150, "z": 7.2, "win": 30 },
+    { "id": "aft shroud blanket", "kind": "hull", "phi": 230, "z": 2.6, "win": 20 },
+    { "id": "aft bulkhead", "kind": "xyz", "p": [0.882, -0.176, 0], "win": 12 },
+    { "id": "solar array back", "kind": "wing", "wing": 0, "u": 0.3, "v": 0.62, "win": 22 },
+    { "id": "forward LGA patch", "kind": "feature", "feature": "lga", "win": 15 },
+    { "id": "logotype", "kind": "feature", "feature": "logo", "win": 12 },
+    { "id": "FHST round aperture", "kind": "feature", "feature": "fhst", "win": 8 }
+  ],
+  "landmarkWhy": "An edge of a detected box that stops at its detection window measures the window, not the feature: the detector ran into the window's border. Such edges are listed in limitedEdges and left out of the distance, and a landmark with no measured edge is reported as not measurable and is not gated. Tolerances are not affected.",
+  "toneWhy": "Each window is a patch of plain skin. The first windows sat on an instrument door, a magnetic torquer and the capture ring, so they measured hardware instead of the surface named in the row.",
+  "states": [
+    { "name": "all panels closed (as photographed)" },
+    { "name": "aperture door open 100 deg", "panels": { "apertureDoor": 100 } },
+    { "name": "bay and instrument doors open", "panels": "doors" }
+  ]
+}
