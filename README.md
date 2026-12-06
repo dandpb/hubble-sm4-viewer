@@ -6,6 +6,8 @@ after Servicing Mission 4 (STS-125, May 2009), with a standalone HTML viewer.
 **Open `dist/hubble-sm4.html` in a browser.** The file is self-contained: no network
 access, no installation, no external assets.
 
+**Live viewer:** <https://vpoqaovs8idqg.space.mcode.io> — the same standalone file, hosted.
+
 ## What is modelled
 
 - **Hull**: aft shroud, equipment section with its ten bays and two trunnion bays, conical
