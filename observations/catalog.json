@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Pilares da Criação",
+    "id": "M16",
+    "file": "m16.jpg",
+    "ra": 274.7007083,
+    "dec": -13.8072306,
+    "credit": "NASA, ESA, Hubble Heritage Team (STScI/AURA)",
+    "year": 2015,
+    "source": "https://science.nasa.gov/asset/hubble/2014-hubble-wfc3uvis-image-of-m16/",
+    "instrument": "WFC3/UVIS",
+    "kind": "Nebulosa de emissão",
+    "note": "Na Nebulosa da Águia, estrelas nascem dentro destas colunas de gás e poeira."
+  },
+  {
+    "name": "Galáxia do Redemoinho",
+    "id": "M51",
+    "file": "m51.jpg",
+    "ra": 202.4682083,
+    "dec": 47.1946667,
+    "credit": "NASA, ESA, S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA)",
+    "year": 2005,
+    "source": "https://science.nasa.gov/asset/hubble/out-of-this-whirl-the-whirlpool-galaxy-m51-and-companion-galaxy/",
+    "instrument": "ACS/WFC",
+    "kind": "Galáxia espiral",
+    "note": "As regiões rosadas ao longo dos braços marcam locais de formação de estrelas."
+  },
+  {
+    "name": "Nebulosa de Órion",
+    "id": "M42",
+    "file": "m42.jpg",
+    "ra": 83.8208333,
+    "dec": -5.3911083,
+    "credit": "NASA, ESA, M. Robberto (STScI/ESA), Hubble Space Telescope Orion Treasury Project Team",
+    "year": 2017,
+    "source": "https://science.nasa.gov/asset/hubble/orion-nebula-2/",
+    "instrument": "ACS/WFC + WFC3/IR",
+    "kind": "Nebulosa de emissão",
+    "note": "A radiação ultravioleta de estrelas jovens esculpe as nuvens de gás e poeira."
+  },
+  {
+    "name": "Galáxia do Sombrero",
+    "id": "M104",
+    "file": "m104.jpg",
+    "ra": 189.9975833,
+    "dec": -11.6230556,
+    "credit": "NASA, Hubble Heritage Team (STScI/AURA)",
+    "year": 2003,
+    "source": "https://science.nasa.gov/asset/hubble/the-majestic-sombrero-galaxy-m104/",
+    "instrument": "ACS/WFC",
+    "kind": "Galáxia",
+    "note": "Visto quase de perfil, o disco de poeira forma uma faixa escura diante do núcleo brilhante."
+  },
+  {
+    "name": "Nebulosa da Borboleta",
+    "id": "NGC 6302",
+    "file": "ngc6302.jpg",
+    "ra": 258.430375,
+    "dec": -37.102775,
+    "credit": "NASA, ESA, Hubble SM4 ERO Team",
+    "year": 2009,
+    "source": "https://science.nasa.gov/asset/hubble/butterfly-emerges-from-stellar-demise-in-planetary-nebula-ngc-6302/",
+    "instrument": "WFC3/UVIS",
+    "kind": "Nebulosa planetária",
+    "note": "O gás expelido pela estrela central forma duas asas que se expandem em direções opostas."
+  },
+  {
+    "name": "Ômega Centauri",
+    "id": "NGC 5139",
+    "file": "ngc5139.jpg",
+    "ra": 201.69125,
+    "dec": -47.4769417,
+    "credit": "NASA, ESA, Hubble SM4 ERO Team",
+    "year": 2009,
+    "source": "https://science.nasa.gov/asset/hubble/omega-centauri/",
+    "instrument": "WFC3/UVIS",
+    "kind": "Aglomerado globular",
+    "note": "A câmera WFC3 registrou cerca de 100 mil estrelas no centro deste aglomerado."
+  }
+]

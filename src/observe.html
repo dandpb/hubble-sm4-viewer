@@ -1,0 +1,91 @@
+<div id="modes" role="group" aria-label="Modo de visualização">
+ <button id="modelTab" aria-pressed="true"><i data-icon="box"></i>Modelo 3D</button>
+ <button id="observeTab" aria-pressed="false"><i data-icon="telescope"></i>Observação</button>
+</div>
+<section id="observing" hidden aria-label="Simulador de observação">
+ <div id="expanse">
+  <canvas id="chart" tabindex="0" aria-label="Mapa celeste. Clique para apontar, arraste para mover a mira ou use as setas."></canvas>
+  <canvas id="orbiter" width="600" height="600" aria-hidden="true"></canvas>
+  <div id="skyAim">
+   <svg width="94" height="94" viewBox="0 0 94 94" fill="none" aria-hidden="true">
+    <circle cx="47" cy="47" r="35" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="1 4"/>
+    <path d="M18 38A30 30 0 0 1 38 18M56 18A30 30 0 0 1 76 38M76 56A30 30 0 0 1 56 76M38 76A30 30 0 0 1 18 56M47 5V29M47 65V89M5 47H29M65 47H89" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="47" cy="47" r="3" fill="currentColor"/>
+   </svg>
+   <div id="skyLabel"></div>
+  </div>
+  <div id="aimStatus"><span></span><b>Apontando</b></div>
+  <div id="skyDock">
+   <div class="mapHint">Clique no céu para apontar ou arraste para explorar</div>
+   <div class="dock">
+    <button id="skyGrid" aria-pressed="false" title="Grade equatorial" aria-label="Grade equatorial"><i data-icon="grid-3x3"></i></button>
+    <button id="skyLines" aria-pressed="true" title="Constelações" aria-label="Constelações"><i data-icon="waypoints"></i></button>
+    <span></span>
+    <button id="skyMinus" title="Afastar" aria-label="Afastar"><i data-icon="minus"></i></button>
+    <output id="fov" title="Campo de visão horizontal do mapa"></output>
+    <button id="skyPlus" title="Aproximar" aria-label="Aproximar"><i data-icon="plus"></i></button>
+    <span></span>
+    <button id="skyRandom" title="Apontar para um campo aleatório" aria-label="Campo aleatório"><i data-icon="shuffle"></i></button>
+   </div>
+  </div>
+  <div id="detectorView" hidden>
+   <div class="plates">
+    <canvas id="plate" aria-label="Resultado da exposição simulada"></canvas>
+    <img id="published" hidden alt="Imagem de referência publicada pela NASA">
+    <button id="enlarge" aria-label="Ampliar imagem" title="Ampliar imagem"><i data-icon="expand"></i></button>
+   </div>
+   <div id="imageCaption"></div>
+  </div>
+ </div>
+ <section id="console" aria-label="Controles de observação">
+  <div id="mapControls">
+   <div class="unit sources"><div class="sectionName"><i data-icon="images"></i>Alvos da NASA</div>
+     <div id="targets"></div>
+   </div>
+   <div class="unit target">
+    <div class="eyebrow" id="origin"></div>
+    <h2 id="objName"></h2><div id="objType"></div>
+    <button id="coords" title="Apontar por coordenadas" aria-label="Apontar por coordenadas">
+      <span>AR <b id="raText"></b></span><span>DEC <b id="decText"></b></span><i data-icon="crosshair"></i>
+    </button>
+   </div>
+   <div class="unit controls">
+    <div class="sectionName"><i data-icon="aperture"></i>Exposição</div>
+    <div id="detectorConfig">
+      <label class="selectWrap"><span>Filtro</span>
+        <select id="band">
+         <option value="rgb">Três filtros · Cor</option>
+         <option value="2">Azul · F438W</option>
+         <option value="1">Verde · F555W</option>
+         <option value="0">IV próximo · F814W</option>
+        </select><i data-icon="chevron-down"></i>
+      </label>
+      <div id="timeChoices" role="group" aria-label="Tempo por filtro">
+       <button data-time="30">30 s</button><button data-time="120">2 min</button><button data-time="600" aria-pressed="true">10 min</button><button data-time="1200">20 min</button>
+      </div>
+      <div id="budget"></div>
+    </div>
+    <button id="capture" class="gold"><i data-icon="camera"></i>Iniciar captura</button>
+   </div>
+  </div>
+  <div id="progressPanel" hidden class="unit">
+   <div class="eyebrow">Simulação acelerada</div>
+   <h2 id="capturingTarget"></h2>
+   <div id="progressMessage" role="status"></div>
+   <progress id="progress" max="1" value="0"></progress>
+   <div id="exposureSteps"></div>
+   <button id="abort" class="subButton"><i data-icon="circle-stop"></i>Cancelar captura</button>
+  </div>
+  <div id="resultPanel" hidden class="unit">
+   <div id="resultKind" class="eyebrow"></div><h2 id="resultName"></h2>
+   <p id="resultInfo"></p>
+   <div id="resultStats"></div>
+   <div id="compareControls"><button id="showCapture" aria-pressed="true">Captura</button><button id="showSource">Original NASA</button></div>
+   <div id="credit"></div>
+   <button id="saveImage" class="subButton"><i data-icon="image-down"></i>Salvar captura</button>
+   <button id="toMap" class="gold"><i data-icon="crosshair"></i>Voltar ao mapa</button>
+  </div>
+ </section>
+</section>
+<dialog id="observeDialog"><div class="paneltitle"><span id="observeTitle"></span><button id="closeObs" aria-label="Fechar"><i data-icon="x"></i></button></div><div id="observeBody"></div></dialog>
+<script type="application/json" id="chartData">/*SKY*/</script>

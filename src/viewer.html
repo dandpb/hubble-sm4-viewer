@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Hubble Space Telescope · Missão de manutenção 4</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="stage">
+  <canvas id="scene" tabindex="0" aria-label="Modelo 3D do Hubble. Arraste para girar e use a roda do mouse para ajustar o zoom. Arraste com o botão direito para deslocar a vista. Pressione Home para voltar à visão geral."></canvas>
+  <div id="tags"></div>
+</main>
+<header>
+ <div class="brand">
+  <svg width="51" height="51" fill="none" viewBox="0 0 56 56" aria-hidden="true">
+   <g transform="rotate(-34 28 28)" stroke="currentColor">
+   <ellipse cx="28" cy="29" rx="26" ry="11" stroke-width="1.4"/>
+   <circle cx="3.4" cy="32.4" r="2.7" fill="currentColor"/>
+   <g fill="#0a1019" stroke-width="2.2" stroke-linejoin="round">
+   <path d="M12 24h12v11H12zM32 24h12v11H32zM17.5 24v11m21-11v11M24 30h8"/>
+   <path d="M24 12h8v20h-8zM22 30h12v12H22zM24 12l-5-6M22 35h12"/>
+   </g></g>
+  </svg>
+  <div><h1>Hubble Space Telescope</h1><div class="kicker"><b>STS-125</b><i></i>Missão SM4<i></i>Maio de 2009</div></div>
+ </div>
+ <nav>
+  <button id="archive" class="framed" aria-label="Capturas desta sessão" title="Capturas desta sessão" hidden><i data-icon="clock"></i><b id="counter">0</b></button>
+  <button id="obsHelp" class="framed" aria-label="Como funciona" title="Como funciona"><i data-icon="circle-question-mark"></i><span>Como funciona</span></button>
+  <button id="photos" class="framed" aria-label="Fotos da missão"><i data-icon="images"></i><span>Fotos da missão</span></button>
+  <button id="export" class="framed" aria-label="Exportar modelo editável" title="Exportar modelo editável (.glb)"><i data-icon="download"></i></button>
+  <button id="full" class="framed" aria-label="Tela cheia" title="Tela cheia"><i data-icon="maximize"></i></button>
+ </nav>
+</header>
+<aside id="inspector">
+ <div class="paneltitle"><button id="collapse" aria-expanded="true"><i data-icon="layers-2"></i>Painéis de acesso<i data-icon="chevron-down"></i></button></div>
+ <div id="list"></div>
+ <div id="lower"><button id="optics"><i data-icon="scan-eye"></i><span>Ver sistema óptico</span><i data-icon="arrow-up-right"></i></button></div>
+</aside>
+<div id="callout" hidden><div><div id="partTitle"></div><div id="partInfo"></div></div><button id="back" aria-label="Voltar à visão geral"><i data-icon="x"></i></button></div>
+<footer>
+ <div class="dock">
+   <button id="home" title="Restaurar vista (Home)" aria-label="Restaurar vista"><i data-icon="house"></i></button>
+   <button id="spin" title="Rotação automática" aria-pressed="false" aria-label="Rotação automática"><i data-icon="rotate-3d"></i></button>
+   <span></span>
+   <button id="minus" aria-label="Afastar" title="Afastar"><i data-icon="minus"></i></button>
+   <button id="plus" aria-label="Aproximar" title="Aproximar"><i data-icon="plus"></i></button>
+   <span></span>
+   <button id="tagsToggle" title="Nomes das peças" aria-label="Nomes das peças" aria-pressed="false"><i data-icon="tags"></i></button>
+   <button id="settings" title="Materiais e iluminação" aria-label="Materiais e iluminação"><i data-icon="sliders-horizontal"></i></button>
+   <button id="help" aria-label="Ajuda" title="Controles do modelo"><i data-icon="circle-question-mark"></i></button>
+ </div>
+</footer>
+<div id="materials" hidden>
+ <div class="paneltitle">Materiais e luz<button id="hideMaterials" aria-label="Fechar"><i data-icon="x"></i></button></div>
+ <div id="sliders"></div>
+ <button id="revert">Restaurar padrões</button>
+</div>
+<div id="status" role="status">Preparando o telescópio…</div>
+<dialog id="modal"><div class="paneltitle"><span id="dialogTitle"></span><button id="closeModal" aria-label="Fechar janela"><i data-icon="x"></i></button></div><div id="content"></div></dialog>
+<!--OBSERVATION-->
+<script type="application/json" id="photoData">/*PHOTOS*/</script>
+<script>/*CODE*/</script>
+<!-- /*CREDITS*/ -->
+</body></html>

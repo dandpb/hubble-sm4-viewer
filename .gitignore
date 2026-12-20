@@ -1,0 +1,27 @@
+# Dados da máquina, dependências e caches
+.env
+.env.*
+*.local
+.local/
+*.log
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.pem
+*.key
+*.pfx
+*.p12
+Thumbs.db
+.DS_Store
+*.zip
+/qa/*.png
+/qa/*.jpg
+/qa/*.json
+/qa/*-log.txt
